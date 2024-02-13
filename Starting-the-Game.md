@@ -11,4 +11,4 @@ Goblins have moved into town, and they're outta control! Maybe a fortnite ago th
 
 The townspeople aren't happy about it. Each of them is coming up with their own plan for dealing with the invaders, and some of them are planning a group retaliation. But the goblin's have ears everywhere, and as their numbers grow, so does their boldness-- and bizarreness. Any talk about removing the goblins is met with court precedings, harassment, or worse.
 
-Will the character decide to help the townspeople, perhaps even explore the town and get to know the citizens? Or will they decide to help the goblins, partaking in their antics and debauchery?
+Will the players decide to help the townspeople, perhaps even explore the town and get to know its citizens? Or will they decide to help the goblins, partaking in their antics and debauchery?
