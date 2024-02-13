@@ -15,7 +15,7 @@ Quotes
 
 Related Quests
 ---
-* Can represent the characters in [Goblin Court](https://github.com/DrewOrtego/recipe-app-api/wiki/Goblin-Court) as the defending lawyer.
+* Can represent the characters in [Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court) as the defending lawyer.
 * Wants the players to do something...
 
 Rewards
