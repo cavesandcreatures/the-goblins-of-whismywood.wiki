@@ -7,7 +7,7 @@ Players who haven't played yet will not know what's going on, so the NPC they're
 
 Plot
 ----
-Goblins have moved into town, and they're outta control! Maybe a fortnite ago the first ones showed up, beligerant and violent, they moved into a few old houses at the edge of town. Shortly thereafter more showed up, and more, until they developed their own little town, clunky system of government, and some makeshift shops for their friends.
+Goblins have moved into town, and they're outta control! Maybe a fortnite ago the first ones showed up, beligerant and threatening, they moved into a few old houses at the edge of town. Shortly thereafter more showed up, and more, until they developed their own little town, clunky system of government, and some makeshift shops for their friends.
 
 The townspeople aren't happy about it. Each of them is coming up with their own plan for dealing with the invaders, and some of them are planning a group retaliation. But the goblin's have ears everywhere, and as their numbers grow, so does their boldness-- and bizarreness. Any talk about removing the goblins is met with court precedings, harassment, or worse.
 
