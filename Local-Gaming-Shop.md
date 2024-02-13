@@ -1,5 +1,5 @@
 Description
-----
+-----------
 The village's Local Gaming Shop! Inside is an array of board games, dice, and toys. 
 
 Plot
@@ -8,7 +8,9 @@ Three teenage boys are huddled around a small table in the back. They are arguin
 
 NPCs
 ----
-
+* Wilbur: playing the Warlock
+* Gabriel: playing the Gladiator
+* Percy: playing the Physician
 
 Quests
 ------
