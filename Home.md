@@ -1,1 +1,1 @@
-Welcome to the recipe-app-api wiki!
+Welcome to the dnd wiki!
