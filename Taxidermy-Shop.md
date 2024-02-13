@@ -1,6 +1,6 @@
 Plot
 ----
-Run by the "[Taxman](https://github.com/DrewOrtego/recipe-app-api/wiki/Taxman)", it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give a [quest](https://github.com/DrewOrtego/recipe-app-api/wiki/Taxman#quest) to find a cryptid in the forest, which turns out to be a druid shapeshifter.
+Run by the "[Taxman](https://github.com/cavesandcreatures/dnd/wiki/Taxman)", it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give a [quest](https://github.com/cavesandcreatures/dnd/wiki/Taxman#quest) to find a cryptid in the forest, which turns out to be a druid shapeshifter.
 
 Setting
 -------
@@ -11,13 +11,13 @@ There is a second room which players will have to earn the right to enter, after
 
 List of Taxidermied Monsters
 ----------------------------
-* [Mimic](https://github.com/DrewOrtego/recipe-app-api/wiki/Mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
+* [Mimic](https://github.com/cavesandcreatures/dnd/wiki/Mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
 
-* [Griffon Head](https://github.com/DrewOrtego/recipe-app-api/wiki/Griffon-Head) Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
+* [Griffon Head](https://github.com/cavesandcreatures/dnd/wiki/Griffon-Head) Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
-* [Beholder Eye Collection](https://github.com/DrewOrtego/recipe-app-api/wiki/Beholder-Eyes-x10): A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
+* [Beholder Eye Collection](https://github.com/cavesandcreatures/dnd/wiki/Beholder-Eyes-x10): A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
 
-* [Owlbear Rug](https://github.com/DrewOrtego/recipe-app-api/wiki/Owlbear-Rug): The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
+* [Owlbear Rug](https://github.com/cavesandcreatures/dnd/wiki/Owlbear-Rug): The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
 
 * [Dragonling](https://roll20.net/compendium/dnd5e/Red%20Dragon%20Wyrmling#content) Trophy: A small taxidermied version of a dragon, mounted on a wooden plaque as a display of a brave adventurer's triumph over a wyrmling.
 
