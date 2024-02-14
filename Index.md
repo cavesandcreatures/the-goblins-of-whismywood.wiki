@@ -24,6 +24,8 @@ Monsters
 --------
 [Beholder Eyes](https://github.com/cavesandcreatures/dnd/wiki/Beholder-Eyes-x10)
 
+[Goblins](https://github.com/cavesandcreatures/dnd/wiki/Goblins)
+
 [Griffon Head](https://github.com/cavesandcreatures/dnd/wiki/Griffon-Head)
 
 [Mimic](https://github.com/cavesandcreatures/dnd/wiki/Mimic)
