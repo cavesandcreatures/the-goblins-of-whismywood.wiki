@@ -4,6 +4,11 @@ What the characters might not realize is that they're in a time loop! At the end
 
 Players who haven't played yet will not know what's going on, so the NPC they're speaking to has to prompt them with a question. They can respond to it as if they know what they're talking about, or with complete gibberish, but the NPC will need to react as if they've been talking for a while, and any unexpected shifts in the conversation should be met with surprise or confusion. Eventually, after the players have played a bit, they can build the context needed to carry on the conversation normally, even fast-track it if needed.
 
+Choosing Characters
+-------------------
+Have all the players use a simplified character sheet. Ignore things that would require counting or tracking, such as gold, food, basic "adventure" items (e.g. rope, bedrolls, etc.) The character sheet could also include only the attributes with which players have bonuses, while leaving out any attributes with +0. They'll have a weapon which they can use for the night, and perhaps spells or scrolls, and maybe potions.
+
+In addition, players could be given random roles at the start of the night with these characters, as well as a main/secret objective, e.g. Nemesis. These objectives could provide people with a chance to "win" the game, or simply find ways to achieve their objectives throughout the adventure. The cards could also include personality traits if the players want to lean into those. The character sheets and the objective cards could be separate, allowing random permutations for future games.
 
 Plot
 ----
