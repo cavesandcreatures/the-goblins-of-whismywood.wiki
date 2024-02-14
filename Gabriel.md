@@ -6,7 +6,7 @@ STR 3, DEX 5, CON 5, INT 10, WIS 3, CHA 5
 
 Personality
 ---
-Nerdy kid from the [Local Gaming Shop](https://github.com/cavesandcreatures/dnd/wiki/Local-Gaming-Shop). Doesn't talk much, and mostly grunts when he says anything. More portly than the other kids.
+Portly kid from the [Local Gaming Shop](https://github.com/cavesandcreatures/dnd/wiki/Local-Gaming-Shop). Doesn't talk much, and mostly grunts when he says anything.
 
 Quotes
 ---
