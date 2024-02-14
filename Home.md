@@ -1,1 +1,8 @@
-Welcome to the dnd wiki!
+Places
+------
+
+NPCs
+----
+
+Quests
+------
