@@ -14,9 +14,15 @@ NPCs
 ----
 [DJ Cowlick](https://github.com/cavesandcreatures/dnd/wiki/DJ-Cowlick)
 
+[Gabriel](https://github.com/cavesandcreatures/dnd/wiki/Gabriel)
+
 [Harvard Law](https://github.com/cavesandcreatures/dnd/wiki/Harvard-Law)
 
+[Percy](https://github.com/cavesandcreatures/dnd/wiki/Percy)
+
 [The Taxman](https://github.com/cavesandcreatures/dnd/wiki/Taxman)
+
+[Wilbur](https://github.com/cavesandcreatures/dnd/wiki/Wilbur)
 
 Quests
 ------
