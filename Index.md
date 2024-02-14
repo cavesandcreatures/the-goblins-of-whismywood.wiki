@@ -12,6 +12,8 @@ Places
 
 NPCs
 ----
+[DJ Cowlick](https://github.com/cavesandcreatures/dnd/wiki/DJ-Cowlick)
+
 [Harvard Law](https://github.com/cavesandcreatures/dnd/wiki/Harvard-Law)
 
 [The Taxman](https://github.com/cavesandcreatures/dnd/wiki/Taxman)
