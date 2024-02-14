@@ -1,8 +1,22 @@
 Places
 ------
+[Local Gaming Shop](https://github.com/cavesandcreatures/dnd/wiki/Local-Gaming-Shop)
+[Taxidermy Shop](https://github.com/cavesandcreatures/dnd/wiki/Taxidermy-Shop)
 
 NPCs
 ----
+[Harvard Law](https://github.com/cavesandcreatures/dnd/wiki/Harvard-Law)
+[The Taxman](https://github.com/cavesandcreatures/dnd/wiki/Taxman)
 
 Quests
 ------
+[Caves and Creatures](https://github.com/cavesandcreatures/dnd/wiki/Caves-and-Creatures)
+[Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court)
+
+Monsters
+--------
+[Beholder Eyes](https://github.com/cavesandcreatures/dnd/wiki/Beholder-Eyes-x10)
+[Griffon Head](https://github.com/cavesandcreatures/dnd/wiki/Griffon-Head)
+[Mimic](https://github.com/cavesandcreatures/dnd/wiki/Mimic)
+[Owlbear Rug](https://github.com/cavesandcreatures/dnd/wiki/Owlbear-Rug)
+
