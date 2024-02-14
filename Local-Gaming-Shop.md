@@ -8,9 +8,9 @@ Three teenage boys are huddled around a small table in the back. They are arguin
 
 NPCs
 ----
-* Wilbur: playing the Warlock
-* Gabriel: playing the Gladiator
-* Percy: playing the Physician
+* [Wilbur](https://github.com/cavesandcreatures/dnd/wiki/Wilbur): playing the Warlock
+* [Gabriel](https://github.com/cavesandcreatures/dnd/wiki/Gabriel): playing the Gladiator
+* [Percy](https://github.com/cavesandcreatures/dnd/wiki/Percy): playing the Physician
 
 Quests
 ------
