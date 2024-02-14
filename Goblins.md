@@ -20,8 +20,6 @@ Actions
 
 Description
 -----------
-The goblins are hedonistic and nihilistic party animals, drinking all night, staying up for days on end, and causing havoc to the villagers. They haven't destroyed anything or killed anyone, but some people have been taken away after being found guilty by GOBLIN COURT.
-
 Goblins should always outnumber the players. This hard loop should be comically enforced-- not dragged out ad-nauseam-- to make it clear to the players that killing all the goblins is not a viable option. Any scenario which results in the players attempting to do so should end with them getting locked up, or brought before [Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court).
 
 Goblins talk in a cockney accent, just like in BG3.
