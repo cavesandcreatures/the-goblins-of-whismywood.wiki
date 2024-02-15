@@ -4,7 +4,7 @@ DM Resources
 
 Places
 ------
-[Dark Forest](https://github.com/cavesandcreatures/dnd/wiki/Dark-Forest)
+[Dark Forest](Dark-Forest)
 
 [Goblin Jail](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Jail)
 
