@@ -6,6 +6,8 @@ Places
 ------
 [Dark Forest](Dark-Forest)
 
+[Dark Forest Cave](Dark-Forest-Cave)
+
 [Goblin Jail](Goblin-Jail)
 
 [Goblin Radio Station (KGBN)](Gobin-Radio-Station-(KGBN))
