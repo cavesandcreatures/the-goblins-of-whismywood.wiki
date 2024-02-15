@@ -46,5 +46,7 @@ Monsters
 
 [Mimic](https://github.com/cavesandcreatures/dnd/wiki/Mimic)
 
+[Owlbear](https://github.com/cavesandcreatures/dnd/wiki/Owlbear)
+
 [Owlbear Rug](https://github.com/cavesandcreatures/dnd/wiki/Owlbear-Rug)
 
