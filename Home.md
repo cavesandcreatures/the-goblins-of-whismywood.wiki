@@ -1,5 +1,3 @@
-DM Resources
-------------
 [Running the Game](Running-the-Game)
 
 Places
