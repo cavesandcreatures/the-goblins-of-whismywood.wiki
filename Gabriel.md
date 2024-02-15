@@ -14,7 +14,7 @@ Quotes
 
 Related Quests
 ---
-* [Caves and Creatures](https://github.com/cavesandcreatures/dnd/wiki/Caves-and-Creatures)
+* [Caves and Creatures](Caves-and-Creatures)
 * [LGS Basement]()
 
 Rewards
