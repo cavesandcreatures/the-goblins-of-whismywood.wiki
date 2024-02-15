@@ -3,9 +3,9 @@
 
 Triggers
 --------
-Whenever the players talk about the goblins, they risk triggering the appearence of **Goblin Court**.
+Whenever the players talk about the goblins, they risk triggering the appearence of Goblin Court.
 
-Once triggered, a goblin will blow on a horn which the players can hear. Moments later, **Marsh** will be carried in on his chair, and Goblin Court will be in session.
+Once triggered, a goblin will blow on a horn which the players can hear. Moments later, [Marsh](Marsh) will be carried in on his chair, and Goblin Court will be in session.
 
 Beginning Goblin Court
 ----------------------
