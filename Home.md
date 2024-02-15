@@ -28,9 +28,11 @@ Quests
 ------
 [Caves and Creatures](https://github.com/cavesandcreatures/dnd/wiki/Caves-and-Creatures)
 
+[Cryptid Hunt](https://github.com/cavesandcreatures/dnd/wiki/Cryptid-Hunt)
+
 [Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court)
 
-[Cryptid Hunt](https://github.com/cavesandcreatures/dnd/wiki/Cryptid-Hunt)
+[LGS Basement](https://github.com/cavesandcreatures/dnd/wiki/Cryptid-Hunt)
 
 Monsters
 --------
