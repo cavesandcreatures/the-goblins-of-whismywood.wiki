@@ -6,6 +6,8 @@ Places
 ------
 [Dark Forest](https://github.com/cavesandcreatures/dnd/wiki/Dark-Forest)
 
+[Goblin Jail](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Jail)
+
 [Goblin Radio Station (KGBN)](https://github.com/cavesandcreatures/dnd/wiki/Gobin-Radio-Station-(KGBN))
 
 [Local Gaming Shop](https://github.com/cavesandcreatures/dnd/wiki/Local-Gaming-Shop)
