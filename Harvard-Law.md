@@ -13,7 +13,7 @@ Sounds like Phil Hartman. An educated lawyer who is passing though the town at t
 Related Quests
 --------------
 * [Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court)
-* Wants the players to do something...
+* Wants the players to do something in return for help...
 
 Rewards
 -------
