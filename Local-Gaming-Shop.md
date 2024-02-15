@@ -8,11 +8,11 @@ Three teenage boys are huddled around a small table in the back. They are arguin
 
 NPCs
 ----
-* [Wilbur](https://github.com/cavesandcreatures/dnd/wiki/Wilbur): playing the Warlock
-* [Gabriel](https://github.com/cavesandcreatures/dnd/wiki/Gabriel): playing the Gladiator
-* [Percy](https://github.com/cavesandcreatures/dnd/wiki/Percy): playing the Physician
+* [Wilbur](Wilbur): playing the Warlock
+* [Gabriel](Gabriel): playing the Gladiator
+* [Percy](Percy): playing the Physician
 
 Quests
 ------
-* [Caves and Creatures](https://github.com/cavesandcreatures/dnd/wiki/Caves-and-Creatures)
+* [Caves and Creatures](Caves-and-Creatures)
 * LGS Basement
