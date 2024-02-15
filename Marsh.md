@@ -1,6 +1,6 @@
 Description
 -----------
-Goblin judge of [Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court). Overweight, talks with the "fat voice" that adds "b"s to everything, and uses a cockney accent just like all the other goblins. Is not very familiar with formal court procedings, but went to a human courtroom once and pieced together some context and buzz words from what he saw there. Runs his court room in a corrupt fashion, favoring the goblin prosecutors in every case. Can be outsmarted with help from [Harvard Law](https://github.com/cavesandcreatures/dnd/wiki/Harvard-Law).
+Goblin judge of [Goblin Court](Goblin-Court). Overweight, talks with the "fat voice" that adds "b"s to everything, and uses a cockney accent just like all the other goblins. Is not very familiar with formal court procedings, but went to a human courtroom once and pieced together some context and buzz words from what he saw there. Runs his court room in a corrupt fashion, favoring the goblin prosecutors in every case. Can be outsmarted with help from [Harvard Law](Harvard-Law).
 
 Stats
 -----
