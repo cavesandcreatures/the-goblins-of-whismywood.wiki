@@ -22,6 +22,6 @@ Actions
 
 Description
 -----------
-Goblins should always outnumber the players. This hard loop should be comically enforced-- not dragged out ad-nauseam-- to make it clear to the players that killing all the goblins is not a viable option. Any scenario which results in the players attempting to do so should end with them getting locked up, or brought before [Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court).
+Goblins should always outnumber the players. This hard loop should be comically enforced-- not dragged out ad-nauseam-- to make it clear to the players that killing all the goblins is not a viable option. Any scenario which results in the players attempting to do so should end with them getting locked up, or brought before [Goblin Court](Goblin-Court).
 
 Goblins talk in a cockney accent, just like in BG3.
