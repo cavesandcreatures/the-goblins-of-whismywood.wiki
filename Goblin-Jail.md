@@ -5,7 +5,9 @@ Players are locked up in Goblin Jail whenever they fail to win a case in [Goblin
 
 Plot
 ----
-The jail is located in the [Dark Forest Cave](Dark-Forest-Cave). At that time, they have a few options:
+The jail is located in the [Dark Forest Cave](Dark-Forest-Cave).
+
+At this point, they have a few options:
 * Break out
 * Get help from [Harvard Law](Harvard-Law), is he shows up
 * Be released by the goblins, but taken to a task such as [Owlbear Tipping](Owlbear-Tipping) for their amusement
