@@ -6,7 +6,7 @@ There's a clearing just beyond the [Dark Forest](https://github.com/cavesandcrea
 
 Ideas
 -----
-...
+There has to be a trick to safely tipping over an owlbear. Not sure what that would be... perhaps drug them first? Or animal-speaking? 
 
 Outcomes
 --------
