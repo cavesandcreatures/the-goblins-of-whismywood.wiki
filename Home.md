@@ -30,7 +30,7 @@ Quests
 
 [Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court)
 
-[]()
+[Cryptid Hunt](https://github.com/cavesandcreatures/dnd/wiki/Cryptid-Hunt)
 
 Monsters
 --------
