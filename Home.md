@@ -38,6 +38,8 @@ Quests
 
 [LGS Basement](https://github.com/cavesandcreatures/dnd/wiki/Cryptid-Hunt)
 
+[Owlbear Tipping](https://github.com/cavesandcreatures/dnd/wiki/Owlbear-Tipping)
+
 Monsters
 --------
 [Beholder Eyes](https://github.com/cavesandcreatures/dnd/wiki/Beholder-Eyes-x10)
