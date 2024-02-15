@@ -23,5 +23,5 @@ Ideas
 
 Outcomes
 --------
-* Players can find [Harvard Law](Harvard-Law), a lawyer who will represent them if they ever find themselves in **Goblin Court**.
-* If found guilty, the players are locked up in a jail-cell in a cave in the dark forest. They'll be tasked with completing a task like **Owlbear Tipping** for the goblin's amusement.
+* Players can find [Harvard Law](Harvard-Law), a lawyer who will represent them and help them escape being detained.
+* If found guilty, the players are locked up in [Goblin Jail](Goblin-Jail) in a in the [Dark Forest Cave](Dark-Forest-Cave).
