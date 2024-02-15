@@ -1,6 +1,6 @@
 DM Resources
 ------------
-[Running the Game](https://github.com/cavesandcreatures/dnd/wiki/Running-the-Game)
+[Running the Game](Running-the-Game)
 
 Places
 ------
@@ -10,49 +10,49 @@ Places
 
 [Goblin Radio Station (KGBN)](Gobin-Radio-Station-(KGBN))
 
-[Local Gaming Shop](https://github.com/cavesandcreatures/dnd/wiki/Local-Gaming-Shop)
+[Local Gaming Shop](Local-Gaming-Shop)
 
-[Taxidermy Shop](https://github.com/cavesandcreatures/dnd/wiki/Taxidermy-Shop)
+[Taxidermy Shop](Taxidermy-Shop)
 
 NPCs
 ----
-[DJ Cowlick](https://github.com/cavesandcreatures/dnd/wiki/DJ-Cowlick)
+[DJ Cowlick](DJ-Cowlick)
 
-[Gabriel](https://github.com/cavesandcreatures/dnd/wiki/Gabriel)
+[Gabriel](Gabriel)
 
-[Harvard Law](https://github.com/cavesandcreatures/dnd/wiki/Harvard-Law)
+[Harvard Law](Harvard-Law)
 
-[Marsh](https://github.com/cavesandcreatures/dnd/wiki/Marsh)
+[Marsh](Marsh)
 
-[Percy](https://github.com/cavesandcreatures/dnd/wiki/Percy)
+[Percy](Percy)
 
-[Taxman](https://github.com/cavesandcreatures/dnd/wiki/Taxman)
+[Taxman](Taxman)
 
-[Wilbur](https://github.com/cavesandcreatures/dnd/wiki/Wilbur)
+[Wilbur](Wilbur)
 
 Quests
 ------
-[Caves and Creatures](https://github.com/cavesandcreatures/dnd/wiki/Caves-and-Creatures)
+[Caves and Creatures](Caves-and-Creatures)
 
-[Cryptid Hunt](https://github.com/cavesandcreatures/dnd/wiki/Cryptid-Hunt)
+[Cryptid Hunt](Cryptid-Hunt)
 
-[Goblin Court](https://github.com/cavesandcreatures/dnd/wiki/Goblin-Court)
+[Goblin Court](Goblin-Court)
 
-[LGS Basement](https://github.com/cavesandcreatures/dnd/wiki/Cryptid-Hunt)
+[LGS Basement](Cryptid-Hunt)
 
-[Owlbear Tipping](https://github.com/cavesandcreatures/dnd/wiki/Owlbear-Tipping)
+[Owlbear Tipping](Owlbear-Tipping)
 
 Monsters
 --------
-[Beholder Eyes](https://github.com/cavesandcreatures/dnd/wiki/Beholder-Eyes-x10)
+[Beholder Eyes](Beholder-Eyes-x10)
 
-[Goblins](https://github.com/cavesandcreatures/dnd/wiki/Goblins)
+[Goblins](Goblins)
 
-[Griffon Head](https://github.com/cavesandcreatures/dnd/wiki/Griffon-Head)
+[Griffon Head](Griffon-Head)
 
-[Mimic](https://github.com/cavesandcreatures/dnd/wiki/Mimic)
+[Mimic](Mimic)
 
-[Owlbear](https://github.com/cavesandcreatures/dnd/wiki/Owlbear)
+[Owlbear](Owlbear)
 
-[Owlbear Rug](https://github.com/cavesandcreatures/dnd/wiki/Owlbear-Rug)
+[Owlbear Rug](Owlbear-Rug)
 
