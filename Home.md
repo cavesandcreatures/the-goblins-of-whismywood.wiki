@@ -26,7 +26,7 @@ NPCs
 
 [Percy](https://github.com/cavesandcreatures/dnd/wiki/Percy)
 
-[The Taxman](https://github.com/cavesandcreatures/dnd/wiki/Taxman)
+[Taxman](https://github.com/cavesandcreatures/dnd/wiki/Taxman)
 
 [Wilbur](https://github.com/cavesandcreatures/dnd/wiki/Wilbur)
 
