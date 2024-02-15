@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Should the players instigate it-- whether intentionally or not-- Goblin Court always has a chance of appearing.
+> Should the players instigate it-- whether intentionally or not-- Goblin Court always has a chance of appearing at anytime.
 
 Triggers
 --------
