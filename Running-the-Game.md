@@ -8,6 +8,8 @@ Choosing Characters
 -------------------
 Have all the players use a simplified character sheet. Ignore things that would require counting or tracking, such as gold, food, basic "adventure" items (e.g. rope, bedrolls, etc.) The character sheet could also include only the attributes with which players have bonuses, while leaving out any attributes with +0. They'll have a weapon which they can use for the night, and perhaps spells or scrolls, and maybe potions.
 
+Ideally, character abilities should lend themselves to resolving some conflicts around the town. E.g. animal speaking can help the players reason with dangerous beasts.
+
 In addition, players could be given random roles at the start of the night with these characters, as well as a main/secret objective, e.g. Nemesis. These objectives could provide people with a chance to "win" the game, or simply find ways to achieve their objectives throughout the adventure. The cards could also include personality traits if the players want to lean into those. The character sheets and the objective cards could be separate, allowing random permutations for future games.
 
 Plot
