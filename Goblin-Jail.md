@@ -5,7 +5,7 @@ Players are locked up in Goblin Jail whenever they fail to win a case in [Goblin
 
 Plot
 ----
-The jail is located in the [Dark Forest Cave](Dark-Forest-Cave).
+The jail is located in the [Forest Cave](Forest-Cave).
 
 At this point, they have a few options:
 * Break out
