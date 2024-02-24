@@ -8,7 +8,8 @@ The players will start here, in mid-conversation with [McWiki](McWiki).
 
 NPCs
 ----
-...
+[McWiki](McWiki) -- the first NPC the players encounter
+[Barkeep](Barkeep)
 
 Quests
 ------
