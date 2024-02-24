@@ -21,3 +21,9 @@ The townspeople aren't happy about it. Each of them is coming up with their own 
 Will the players decide to help the townspeople, perhaps even explore the town and get to know its citizens? Or will they decide to help the goblins, partaking in their antics and debauchery?
 
 To complicate matters, the players seem to be stuck in some sort of time loop. Every night, after a day of adventuring, they awaken at the Inn, seated at a table and speaking-- mid-sentence-- to a man. Even players who have died awaken here like nothing happened. Sometimes they have memories of previous days in the town, and sometimes not. How did they get to the Inn? Why do they keep reliving the same day over and over? And why can't they seem to stray too far from the town without disappearing into a mist and awakening the next day at the Inn?
+
+Running the Game
+----------------
+This is designed to be a fast-paced, lightweight DnD adventure. Players should be able to complete one or two quests per session, and if they come back on a different night, they should be able to speed-run those quests and possibly the entire campaign in ~3 hours. This adventure offers something that's unusual in the DnD universe: a chance for beginners and veterans to join forces and experience this weird, wacky world.
+
+As such, the design of the game should revolve around efficiency, and only focus on details which the players inquire about. Also, each quest should offer no more than two battles, and a collabortive or interactive puzzle. The players should get a chance to improvise solutions, lean into their characters, or decode a challenge on a regular basis.
