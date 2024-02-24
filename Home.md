@@ -2,9 +2,9 @@
 
 Places
 ------
-[Dark Forest](Dark-Forest)
+[Forest](Forest)
 
-[Dark Forest Cave](Dark-Forest-Cave)
+[Forest Cave](Forest-Cave)
 
 [Goblin Jail](Goblin-Jail)
 
