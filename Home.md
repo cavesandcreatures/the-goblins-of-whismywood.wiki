@@ -12,6 +12,8 @@ Places
 
 [Local Gaming Shop](Local-Gaming-Shop)
 
+[Tavern](Tavern)
+
 [Taxidermy Shop](Taxidermy-Shop)
 
 NPCs
@@ -23,6 +25,8 @@ NPCs
 [Harvard Law](Harvard-Law)
 
 [Marsh](Marsh)
+
+[McWiki](McWiki)
 
 [Percy](Percy)
 
