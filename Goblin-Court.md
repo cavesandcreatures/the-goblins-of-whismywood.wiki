@@ -24,4 +24,4 @@ Ideas
 Outcomes
 --------
 * Players can find [Harvard Law](Harvard-Law), a lawyer who will represent them and help them escape being detained.
-* If found guilty, the players are locked up in [Goblin Jail](Goblin-Jail) in a in the [Dark Forest Cave](Dark-Forest-Cave).
+* If found guilty, the players are locked up in [Goblin Jail](Goblin-Jail) in a in the [Forest Cave](Forest-Cave).
