@@ -58,5 +58,5 @@ Monsters
 
 Resources
 ---------
-[https://dicegrimorium.com/free-rpg-map-library/]https://dicegrimorium.com/free-rpg-map-library/
+[https://dicegrimorium.com/free-rpg-map-library/](https://dicegrimorium.com/free-rpg-map-library/)
 
