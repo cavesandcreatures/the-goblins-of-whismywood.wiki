@@ -18,6 +18,8 @@ Places
 
 NPCs
 ----
+[Barkeep](Barkeep)
+
 [DJ Cowlick](DJ-Cowlick)
 
 [Gabriel](Gabriel)
