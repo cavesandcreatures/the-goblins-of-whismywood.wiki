@@ -48,6 +48,8 @@ Quests
 
 [Owlbear Tipping](Owlbear-Tipping)
 
+[Owlbear Quest](Owlbear-Quest)
+
 Monsters
 --------
 [Beholder Eyes](Beholder-Eyes-x10)
@@ -61,6 +63,10 @@ Monsters
 [Owlbear](Owlbear)
 
 [Owlbear Rug](Owlbear-Rug)
+
+Items
+-----
+[Mellowberry](Mellowberry)
 
 Resources
 ---------
