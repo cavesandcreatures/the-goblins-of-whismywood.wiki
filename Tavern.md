@@ -8,8 +8,9 @@ The players will start here, in mid-conversation with [McWiki](McWiki).
 
 NPCs
 ----
-[McWiki](McWiki) -- the first NPC the players encounter
-[Barkeep](Barkeep)
+[McWiki](McWiki) -- Town gossip who frequents the tavern.
+
+[Barkeep](Barkeep) -- Half-orc who runs the tavern as both barkeep and bouncer.
 
 Quests
 ------
