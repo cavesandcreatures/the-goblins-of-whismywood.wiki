@@ -2,7 +2,7 @@ Triggers
 --------
 If the players are captured by the goblins or make a deal with them, they might be tasked with some good old fashioned owlbear tipping.
 
-There's a clearing just beyond the [Dark Forest](Dark-Forest) which sometimes has a small herd of [owlbears](Owlbear). The goblins have seen them here, and maybe even lost a few friends to them. Being inebriated on a regular basis, the goblins occasionally make a sport out of attempting to tip over an owlbear in the field, and avoid being ripped to shreds.
+There's a clearing just beyond the [Forest](Forest) which sometimes has a small herd of [owlbears](Owlbear). The goblins have seen them here, and maybe even lost a few friends to them. Being inebriated on a regular basis, the goblins occasionally make a sport out of attempting to tip over an owlbear in the field, and avoid being ripped to shreds.
 
 Ideas
 -----
