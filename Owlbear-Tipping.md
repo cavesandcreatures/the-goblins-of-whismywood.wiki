@@ -10,4 +10,10 @@ There has to be a trick to safely tipping over an owlbear. Not sure what that wo
 
 Outcomes
 --------
-...
+1. Reason with the [Owlbear](Owlbear). If a player has animal-speaking, they can communicate with the owlbear. In doing so, they can calm the owlbear and eventually learn that the goblins have been sending people (and sometimes goblins) to try and tip over the owlbear, and that it always ends with the owlbear sleepily smushing them into the ground. The owlbear openingly ponders on why it is so sleepy all the time, and the players will have a chance to figure out why with the [Owlbear Quest](Owlbear-Quest).
+
+2. Attempt to put the owlbear to sleep or incapacitate it somehow to successfully tip it over. Since the owlbear is so sleepy to begin with, it won't be as hard as expected. The players don't know this without the help of an insight check, or similar. Doing so will entertain the goblins, allowing the players to escape, or continue working with them on the [Goblin Quest](Goblin-Quest).
+
+3. Fight and kill the owlbear. The owlbear will be tough, despite being a bit sleepy. Killing the owlbear will entertain the goblins, and result in a chance to complete the [Goblin Quest](Goblin-Quest).
+
+4. Get killed by the owlbear. It shouldn't be too hard for the owlbear to kill a party of four unless the players pull out some serious stops to fight back, such as a scroll or two.
