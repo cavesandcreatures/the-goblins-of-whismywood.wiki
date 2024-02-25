@@ -18,7 +18,7 @@ Skills and Senses
 
 Attacks
 -------
-**Multiattack**: The owlbear makes two attacks: one with its beak and one with its claws.
+**Multiattack**: The owlbear makes two attacks: one with its beak and one with its claws. If the owlbear is sleepy, it will make the second attack with disadvantage.
 
 **Beak**: Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (1d10 + 5) piercing damage.
 
