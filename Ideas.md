@@ -1,0 +1,1 @@
+- Incorporate more non-traditional types of quests which force players to improv more and lean into their characters
