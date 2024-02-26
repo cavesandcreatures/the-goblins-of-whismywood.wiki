@@ -1,5 +1,7 @@
 [Running the Game](Running-the-Game)
 
+[Ideas](Ideas)
+
 Places
 ------
 [Forest](Forest)
