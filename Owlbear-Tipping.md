@@ -19,3 +19,6 @@ Outcomes
 Helpful Skills
 --------------
 [Animal Speaking](https://roll20.net/compendium/dnd5e/Speak%20with%20Animals#content)
+
+[Animal Friendship](https://roll20.net/compendium/dnd5e/Spells:Animal%20Friendship#content)
+
