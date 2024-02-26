@@ -8,6 +8,8 @@ Find out why the Owlbear is sleepy all the time! If the players investigate clos
 
 The players can examine the Owlbear's droppings too, just like in Jurassic Park.
 
+TODO: Find a creative puzzle to resolve the investigation. As of this writing, the player's success is entirely dependent on interviewing the Owlbear, which will work, but they might need some sort of cue to understand what to look for.
+
 Outcomes
 --------
 Alerting the Owlbear about the berries will allow the them to avoid eating the berries from now on, which means they won't be sleepy anymore. After a while, they'll be energetic and friendly with the players.
