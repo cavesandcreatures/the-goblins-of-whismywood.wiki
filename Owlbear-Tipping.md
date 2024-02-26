@@ -15,3 +15,7 @@ Outcomes
 3. Fight and kill the owlbear. The owlbear will be tough, despite being a bit sleepy. Killing the owlbear will entertain the goblins, and result in a chance to complete the [Goblin Quest](Goblin-Quest).
 
 4. Get killed by the owlbear. It shouldn't be too hard for the owlbear to kill a party of four unless the players pull out some serious stops to fight back, such as a scroll or two.
+
+Helpful Skills
+--------------
+[Animal Speaking](https://roll20.net/compendium/dnd5e/Speak%20with%20Animals#content)
