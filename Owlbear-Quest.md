@@ -6,9 +6,13 @@ Scene
 -----
 Find out why the Owlbear is sleepy all the time! If the players investigate closely enough, they'll find out that the Owlbear has been snacking on some nearby [Mellowberry](Mellowberry). 
 
-The players can examine the Owlbear's droppings too, just like in Jurassic Park.
 
-TODO: Find a creative puzzle to resolve the investigation. As of this writing, the player's success is entirely dependent on interviewing the Owlbear, which will work, but they might need some sort of cue to understand what to look for.
+Much of the players success is entirely dependent on interviewing the Owlbear, which will work, but they might need some sort of cue to understand what to look for.
+
+When playing the Owlbear, add in some behavior that indicates stomach issues. Maybe burp, grab your stomach, or other small things to indicate something's wrong. If the players aren't focusing on that, have the Owlbear throw up or poop, and then apologize and say, "that's been happening a lot lately." Maybe even have the Owlbear indicate that they feel fine in the morning before breakfast, or other meals.
+
+Allow preception or nature checks to give hints about the issue with the Mellowberries. This should also give the players the idea that they can use the Mellowberries in a creative way. The players can examine the Owlbear's droppings too, just like in Jurassic Park.
+
 
 Outcomes
 --------
