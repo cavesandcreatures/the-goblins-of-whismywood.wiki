@@ -9,6 +9,7 @@ Shortly after entering the [Forest](Forest), the players can find footprints tha
 The players can find ways to quiet themselves, but trapping the Jackalope won't be as simple as sneaking up behind it. They will have to work together to get the Jackalope to either fall into a trap, or lead it directly into another player who can attempt to grapple it. 
 
 TODO Work out the details of the puzzle. The Jackalope's movement should be determined by where it detects sound, and where it sees the players. By using these signals, the players should be able to determine a way to steer the Jackalope where they want.
+The basis of the puzzle should be modeled after Letters from White Chapel, or Mind MGMT. The Jackalope will have a secret starting location, the players will find tracks showing where it has moved, and they will try to locate it while trying not to scare it away. They could also set traps on spaces to try and force it's movement somewhere. Lots of options here for a quick secret-location game.
 
 Outcomes
 --------
