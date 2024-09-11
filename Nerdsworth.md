@@ -8,7 +8,7 @@ Personality
 -----------
 A human wizard with exceptional intelligence, Nerdsworth has accidentally caused the time loop, and needs help fixing it.
 
-The party can find him in [Goblin Jail](Goblin Jail) having been locked up there and unable to break out. Consequentially he doesn't have the means to fix the time loop, and has been spending each iteration in there.
+The party can find him in (Goblin Jail)[Goblin Jail] having been locked up there and unable to break out. Consequentially he doesn't have the means to fix the time loop, and has been spending each iteration in there.
 
 Quotes
 ------
