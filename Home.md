@@ -32,7 +32,7 @@ NPCs
 
 [McWiki](McWiki)
 
-[Nerdworth](Nerdsworth)
+[Nerdsworth](Nerdsworth)
 
 [Percy](Percy)
 
