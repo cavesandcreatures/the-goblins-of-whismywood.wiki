@@ -32,6 +32,8 @@ NPCs
 
 [McWiki](McWiki)
 
+[Nerdworth](Nerdsworth)
+
 [Percy](Percy)
 
 [Taxman](Taxman)
