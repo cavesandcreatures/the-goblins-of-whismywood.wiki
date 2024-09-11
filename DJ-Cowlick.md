@@ -2,6 +2,10 @@ Description
 -----------
 Host and curator of the radio station, KGBN. A vain goblin whose name comes from the bad toupee he always wears. He speaks like a morning-time radio host, talking fast and making his own sound effects on occasion, sometimes from his mouth and sometimes from objects like breaking glass or percussion instruments.
 
+Personality
+-----------
+Sounds like a morning radio host, but maybe with the Cockney accent.
+
 Related Quests
 --------------
 ???
