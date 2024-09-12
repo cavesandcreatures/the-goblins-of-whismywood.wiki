@@ -9,8 +9,8 @@ Three teenage boys are huddled around a small table in the back. They are arguin
 NPCs
 ----
 * [Wilbur](Wilbur): playing the Warlock
-* [Gabriel](Gabriel): playing the Gladiator
-* [Percy](Percy): playing the Physician
+* [Gabe](Gabe): playing the Gladiator
+* [Phil](Phil): playing the Physician
 
 Quests
 ------
