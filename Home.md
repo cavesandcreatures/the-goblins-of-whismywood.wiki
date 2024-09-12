@@ -48,8 +48,6 @@ Quests
 
 [Goblin Court](Goblin-Court)
 
-[Goblin Quest](Goblin-Quest)
-
 [LGS Basement](Cryptid-Hunt)
 
 [Owlbear Tipping](Owlbear-Tipping)
