@@ -19,7 +19,7 @@ Keeps weapons around to fight off any goblins who try to break in. Maybe a coupl
 
 Related Quests
 ---
-Wants a new cryptid for his collection. Players can bring the taxidermist the Jackaloupe from the Dark Forest.
+Wants a new cryptid for his collection. Players can bring the taxidermist the [Jackaloupe](Jackaloupe) from the Dark Forest. However, the Jackaloupe is a [Druid](Druid) who knows that the Taxman has a timepiece piece, and will encourage the team to take it from him, knowing that he will be partially reanimated if they don't.
 
 Rewards
 ---
