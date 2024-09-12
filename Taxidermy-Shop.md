@@ -1,6 +1,6 @@
 Plot
 ----
-Run by the ["Taxman"](Taxman), it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give the [Cyptid Hunt Quest](Cryptid-Hunt) to find a cryptid in the [Forest](Forest), which turns out to be a [druid shapeshifter](Druid).
+Run by the ["Taxman"](Taxman), it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give the [Cyptid Hunt Quest](cryptid-hunt) to find a cryptid in the [Forest](Forest), which turns out to be a [druid shapeshifter](Druid).
 
 Setting
 -------
