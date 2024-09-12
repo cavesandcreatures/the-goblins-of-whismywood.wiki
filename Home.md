@@ -24,7 +24,7 @@ NPCs
 
 [DJ Cowlick](DJ-Cowlick)
 
-[Gabriel](Gabriel)
+[Gabe](Gabe)
 
 [Harvard Law](Harvard-Law)
 
@@ -34,7 +34,7 @@ NPCs
 
 [Nerdsworth](Nerdsworth)
 
-[Percy](Percy)
+[Phil](Phil)
 
 [Taxman](Taxman)
 
