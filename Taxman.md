@@ -3,7 +3,7 @@ Haven't picked a name yet
 Stats
 ---
 
-AC 13, HP 50, SPD 15
+AC 13, HP 40, SPD 15
 
 STR 18, DEX 20, CON 13, INT 10, WIS 10, CHA 7
 
