@@ -1,6 +1,6 @@
 Plot
 ----
-Run by the ["Taxman"](Taxman), it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give the [Cyptid Hunt Quest](cryptid-hunt) to find a cryptid in the [Forest](Forest), which turns out to be a [druid shapeshifter](Druid).
+Run by the ["Taxman"](Taxman), it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give the [Cyptid Hunt Quest](cryptid-hunt) to find a cryptid in the [Forest](forest), which turns out to be a [Druid Shapeshifter](druid).
 
 Setting
 -------
@@ -13,11 +13,11 @@ List of Taxidermied Monsters
 ----------------------------
 * [Mimic](Mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
 
-* [Griffon Head](Griffon-Head) Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
+* [Griffon Head](griffon-head) Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
-* [Beholder Eye Collection](Beholder-Eyes-x10): A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
+* [Beholder Eye Collection](beholder-eyes-x10): A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
 
-* [Owlbear Rug](Owlbear-Rug): The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
+* [Owlbear Rug](owlbear-rug): The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
 
 * [Dragonling](https://roll20.net/compendium/dnd5e/Red%20Dragon%20Wyrmling#content) Trophy: A small taxidermied version of a dragon, mounted on a wooden plaque as a display of a brave adventurer's triumph over a wyrmling.
 
