@@ -56,6 +56,8 @@ Quests
 
 [Owlbear Quest](Owlbear-Quest)
 
+[Taxman's Timepiece](Taxman's-Timepiece)
+
 Monsters
 --------
 [Beholder Eyes](Beholder-Eyes-x10)
