@@ -12,7 +12,7 @@ Sounds like Rex Harrison from Dr. Dolittle, or maybe Hugh Grant from Paddington 
 
 Will only transform back into a human if cornered during the [Cryptid Hunt](cryptid-hunt). Once transformed, he begs the party not to capture him, explaining that the [Taxman](taxman) will kill him if he ever catches him in an animal shape, and that he has some sort of strange, magical object which allows him to reanimate dead animals, including his taxidermied prizes. He's horrified by this, and scared that he'll end up like them.
 
-The party can hatch a plan with Derek to steal the timepiece piece from the Taxman, and saving the taxidermied animals from having to be reanimated. Derek can offer his help, and the party can have him join for the [Taxman's Timepiece](taxmans-timepiece) quest.
+The party can hatch a plan with Derek to steal the timepiece piece from the Taxman, and saving the taxidermied animals from having to be reanimated. Derek can offer his help, and the party can have him join for the [Taxman's Timepiece](taxman's-timepiece) quest.
 
 Quotes
 ---
