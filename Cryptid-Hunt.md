@@ -23,23 +23,23 @@ Players start at the bottom of the forest map. DM chooses a secret location for 
 
 For action 1, the following outcomes are possible:
 1-5: They cannot discern which way the rabbit went.
-6-10: They see footprints from many animals, and can see three possible directions of the rabbit, one of which points directly at the rabbit.
-12-15: They can make out two possible directions the rabbit moved, one of which points directly at the rabbit.
-16-20: They see rabbit footprints pointing in the exact direction the rabbit.
+6-10: They see a clue which reveals three possible directions of the rabbit, one of which points directly at the rabbit.
+12-15: They can make out two possible directions of the rabbit, one of which points directly at the rabbit.
+16-20: They see a clue pointing in the exact direction the rabbit.
 
 For action 2, the following outcomes are possible:
-1-5: They move loudly enough that the rabbit can hear them from four spaces away.
-2-10: They move loudly enough that the rabbit can hear them from three spaces away.
-11-15: They are quiet and the rabbit can only hear them from two spaces away.
-16-20: They make no noise while moving.
+1-5: They move loudly enough that the rabbit can hear them from four adjacent spaces away.
+2-10: They move loudly enough that the rabbit can hear them from three adjacent spaces away.
+11-15: They are quiet and the rabbit can only hear them from two adjacent spaces away.
+16-20: They make no noise while moving and do not alert the rabbit.
 
 The DM will control the rabbit and uses the following rules for movement in between the DM's turns:
 - Anytime a player makes noise that's loud enough for it to hear, they are alerted, and fixate their gaze in the direction of that player for the rest of the round.
-- If another player makes a noise that's loud enough for it to hear, it can move up to three adjacent spaces.
+- If another player makes a noise that's loud enough for it to hear, it can move up to three adjacent spaces. This movement must be in a direction that does not move towards either of the two players it heard this round.
 
-On the DM's turn, they can move up to three adjacent spaces in any direction. This will leave footprints on the spaces it moved, potentially showing it's direction of movement.
+On the DM's turn, they can move the rabbit up to three adjacent spaces in any direction.
 
-To catch the rabbit, two players must 
+To catch the rabbit, the players must corner it.
 
 
 Related Items
