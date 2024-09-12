@@ -22,6 +22,8 @@ NPCs
 ----
 [Barkeep](Barkeep)
 
+[Derek the Druid](Derek-the-Druid)
+
 [DJ Cowlick](DJ-Cowlick)
 
 [Gabe](Gabe)
