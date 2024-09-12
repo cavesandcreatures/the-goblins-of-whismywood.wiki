@@ -18,7 +18,7 @@ Actions
 ---
 Quarterstaff. 
 Melee Weapon Attack: +2 to hit (+4 to hit with shillelagh), reach 5 ft., one target. 
-Hit: 3 (1d6) bludgeoning damage, 4 (1d8) bludgeoning damage if wielded with two hands, or 6 (1d8 + 2) bludgeoning damage with [shillelagh](https://5e.tools/spells.html#shillelagh_phb).
+Hit: 3 (1d6) bludgeoning damage, 4 (1d8) bludgeoning damage if wielded with two hands, or 6 (1d8 + 2) bludgeoning damage with shillelagh.
 
 Related Quests
 ---
