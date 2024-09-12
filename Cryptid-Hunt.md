@@ -6,10 +6,7 @@ Scene
 -----
 Shortly after entering the [Forest](Forest), the players can find footprints that match a large rabbit. Following those footprints will eventually lead them to the Jackalope's location, where they will see the Jackalope before it notices them. The players will need to figure out a way to sneak up on the Jackalope and catch it without alerting it and having it run away.
 
-The players can find ways to quiet themselves, but trapping the Jackalope won't be as simple as sneaking up behind it. They will have to work together to get the Jackalope to either fall into a trap, or lead it directly into another player who can attempt to grapple it. 
-
-TODO Work out the details of the puzzle. The Jackalope's movement should be determined by where it detects sound, and where it sees the players. By using these signals, the players should be able to determine a way to steer the Jackalope where they want.
-The basis of the puzzle should be modeled after Letters from White Chapel, or Mind MGMT. The Jackalope will have a secret starting location, the players will find tracks showing where it has moved, and they will try to locate it while trying not to scare it away. They could also set traps on spaces to try and force it's movement somewhere. Lots of options here for a quick secret-location game.
+The players can find ways to quiet themselves, but trapping the Jackalope won't be as simple as sneaking up behind it. They will have to work together to get the Jackalope to either fall into a trap, or lead it directly into another player who can attempt to grapple it.
 
 Outcomes
 --------
@@ -18,14 +15,14 @@ Upon catching the Jackalope, it should transform into a [Druid](Druid). If the p
 Puzzle Rules
 ------------
 Players start at the bottom of the forest map. DM chooses a secret location for the Jackalope to start, preferably one far away from the players, or near if time is short. Play starts with the player to the left of the DM and proceeds clockwise around the table. On a turn, a player can take one of two actions: 
-1) They can roll for investigation to see if they spot any clues about the Jackalope's whereabouts. Players may apply their INV modifiers to rolls for action 1.
-2) They can attempt to move to a single space, rolling DEX (for stealth) to determine if they make any noise. Players may apply their DEX modifiers to rolls for action 2.
+1) Look for clues. They can roll for investigation to see if they spot any clues about the Jackalope's whereabouts. Players may apply their INV modifiers to rolls for action 1.
+2) Move through the forest. They can attempt to move to a single space, rolling DEX (for stealth) to determine if they make any noise. Players may apply their DEX modifiers to rolls for action 2.
 
 For action 1, the following outcomes are possible:
 1-5: They cannot discern which way the Jackalope went.
 6-10: They see a clue which reveals three possible directions of the Jackalope, one of which points directly at the Jackalope.
 12-15: They can make out two possible directions of the Jackalope, one of which points directly at the Jackalope.
-16-20: They see a clue pointing in the exact direction the Jackalope.
+16-20: They see a clue pointing to the exact direction the Jackalope.
 
 For action 2, the following outcomes are possible:
 1-5: They move loudly enough that the Jackalope can hear them from four adjacent spaces away.
@@ -37,10 +34,11 @@ The DM will control the Jackalope and uses the following rules for movement in b
 - Anytime a player makes noise that's loud enough for it to hear, they are alerted, and fixate their gaze in the direction of that player for the rest of the round.
 - If another player makes a noise that's loud enough for it to hear, it can move up to three adjacent spaces. This movement must be in a direction that does not move towards either of the two players it heard this round.
 
-On the DM's turn, they can move the Jackalope up to three adjacent spaces in any direction.
+On the DM's turn, they can move the Jackalope up to two adjacent spaces in any direction.
 
-To catch the Jackalope, the players must corner it. This can be achieved by forcing it to run into an area where there is only one path in/out. Players might need to employ this method to catch it.
+To catch the Jackalope, the players must corner it. This can be achieved by forcing it to run into an area where there is only one path in/out. Players might need to employ this method to catch it, or find another creative solution.
 
 
 Related Items
 -------------
+N/A
