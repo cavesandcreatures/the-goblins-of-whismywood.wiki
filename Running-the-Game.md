@@ -1,6 +1,6 @@
 The story begins in a [tavern](Tavern). All the players are huddled around a table, and [a man](McWiki) is speaking to them about the latest news in town.
 
-What the players might not realize is that they're in a time loop! At the end of every session, the time loop "resets" them back to the tavern, in the middle of the conversation. This also resets everything they've done in the world. Think of the state of the game at the beginning of a session as a "save point", giving the players a chance to experience the same scenarios in different ways, or even "speed run" through them once they've learned the right tricks. Ultimately, the time loop can be stopped, but how?
+What the players might not realize is that they're in a time loop! At the end of every session, the time loop "resets" them back to the tavern, in the middle of this initial conversation. This also resets everything they've done in the world, mostly. Think of the state of the game at the beginning of a session as a "save point", giving the players a chance to experience the same scenarios in different ways, or even "speed run" through them once they've learned the right tricks. Ultimately, the time loop can be stopped, but how?
 
 The DM can decide whether or not to tell the players about the time loop before the first session start. However the NPCs are aware of the time loop regardless of their feelings about it.
 
@@ -20,7 +20,7 @@ The townspeople aren't happy about it. Each of them is coming up with their own 
 
 Will the players decide to help the townspeople, perhaps even explore the town and get to know its citizens? Or will they decide to help the goblins, partaking in their antics and debauchery?
 
-To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. Every night, after a day of adventuring, they awaken at the Inn, seated at a table and speaking-- mid-sentence-- to the same man, everyday. Even players who have died awaken here like nothing happened. Sometimes they have memories of previous days in the town, and sometimes not. How did they get to the Inn? Why do they keep reliving the same day over and over? And why can't they seem to stray too far from the town without disappearing into a mist and awakening the next day at the Inn?
+To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. Every night, after a day of adventuring, they awaken at the Inn, seated at a table and speaking-- mid-sentence-- to the same man. Even players who have died awaken here like nothing happened. Sometimes they have memories of previous days in the town, and sometimes not. How did they get to the Inn? Why do they keep reliving the same day over and over? And why can't they seem to stray too far from the town without disappearing into a mist and awakening the next day at the Inn?
 
 Running the Game
 ----------------
