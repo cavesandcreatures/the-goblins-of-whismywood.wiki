@@ -8,7 +8,7 @@ Personality
 ---
 A human wizard with exceptional intelligence, Nerdsworth has accidentally caused the time loop, and needs help fixing it.
 
-The party can find him in [Goblin Jail](goblin-jail) having been locked up there and unable to break out. Consequentially he doesn't have the means to fix the time loop, and has been spending each iteration in there.
+The party can find him in [Goblin Jail](Goblin-Jail) having been locked up there and unable to break out. When he was arrested, the goblins apprehended his pocessions, including the timepiece he built and was with which he had been tinkering. The goblins fought each other over the catch to hold it, consequently breaking it into four pieces, one of which Nerdworth still has. Nerdsworth has no idea what happened to the rest of it [it has been traded or sold off to various town residents] and wants desperately to find the other pieces and get it back together. Consequentially he doesn't currently have the means to fix the time loop, and has been spending each iteration in goblin jail.
 
 Nerdsworth is not great with people. He's a bit arrogant, having had an exceptional intellect compared to his peers in wizard school (he was in Pufflehuff). Emotionally, he's a wreck: he knows he messed up, and he's not sure how to fix it, but he is slowly accepting that he can't do it alone. He can join the party, in which case he can provide invaluable knowledge when they have questions about the time loop.
 
