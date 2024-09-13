@@ -1,19 +1,19 @@
 Triggers
---------
+---
 This quest is given by the [Taxman](Taxman). He is looking for a [Jackalope](Jackalope) to stuff and wants the players to catch it for him.
 
 Scene
------
+---
 Shortly after entering the [Forest](Forest), the players can find footprints that match a large rabbit. Following those footprints will eventually lead them to the Jackalope's location, where they will see the Jackalope before it notices them. The players will need to figure out a way to sneak up on the Jackalope and catch it without alerting it and having it run away.
 
 The players can find ways to quiet themselves, but trapping the Jackalope won't be as simple as sneaking up behind it. They will have to work together to get the Jackalope to either fall into a trap, or lead it directly into another player who can attempt to grapple it.
 
 Outcomes
---------
+---
 Upon catching the Jackalope, it should transform into a [Druid](Druid). If the players wound it, they shouldn't necessarily kill it, although this might be inevitable depending on how they attack it. Upon transforming into the Druid, they can interact and unlock a new quest.
 
 Puzzle Rules
-------------
+---
 A Jackaloupe has been spotted in this forest! The players will hunt it down and catch it by using their investigation and sneak skills. The Jackloupe will try its best to not get caught. 
 
 To catch the Jackalope, the players must corner it. This can be achieved by forcing it to run into an area where there is only one path in/out. Players might need to employ this method to catch it, or find another creative solution.
@@ -57,5 +57,8 @@ The DM will control the Jackalope and uses the following rules for movement in b
 On the DM's turn, they can move the Jackalope up to two adjacent spaces in any direction.
 
 Related Items
--------------
+---
 N/A
+
+Maps
+---
