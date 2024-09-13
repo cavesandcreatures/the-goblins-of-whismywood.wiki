@@ -18,7 +18,9 @@ Players start at the bottom of the forest map. DM chooses a secret location for 
 1) Look for clues. They can roll for investigation to see if they spot any clues about the Jackalope's whereabouts. Players may apply their INV modifiers to rolls for action 1.
 2) Move through the forest. They can attempt to move to a single space, rolling DEX (for stealth) to determine if they make any noise. Players may apply their DEX modifiers to rolls for action 2.
 
-For action 1, the following outcomes are possible:
+---
+
+**For action 1**, the following outcomes are possible:
 
 1-5: They cannot discern which way the Jackalope went.
 
@@ -28,7 +30,9 @@ For action 1, the following outcomes are possible:
 
 16-20: They see a clue pointing to the exact direction the Jackalope.
 
-For action 2, the following outcomes are possible:
+---
+
+**For action 2**, the following outcomes are possible:
 
 1-5: They move loudly enough that the Jackalope can hear them from four adjacent spaces away.
 
@@ -38,11 +42,15 @@ For action 2, the following outcomes are possible:
 
 16-20: They make no noise while moving and do not alert the Jackalope.
 
+---
+
 The DM will control the Jackalope and uses the following rules for movement in between the DM's turns:
 - Anytime a player makes noise that's loud enough for it to hear, they are alerted, and fixate their gaze in the direction of that player for the rest of the round.
 - If another player makes a noise that's loud enough for it to hear, it can move up to three adjacent spaces. This movement must be in a direction that does not move towards either of the two players it heard this round.
 
 On the DM's turn, they can move the Jackalope up to two adjacent spaces in any direction.
+
+---
 
 To catch the Jackalope, the players must corner it. This can be achieved by forcing it to run into an area where there is only one path in/out. Players might need to employ this method to catch it, or find another creative solution.
 
