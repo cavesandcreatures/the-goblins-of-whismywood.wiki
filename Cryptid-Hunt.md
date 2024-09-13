@@ -14,9 +14,15 @@ Upon catching the Jackalope, it should transform into a [Druid](Druid). If the p
 
 Puzzle Rules
 ------------
-Players start at the bottom of the forest map. DM chooses a secret location for the Jackalope to start, preferably one far away from the players, or near if time is short. Play starts with the player to the left of the DM and proceeds clockwise around the table. On a turn, a player can take one of two actions, or take no actions: 
-1) Look for clues. They can roll for investigation to see if they spot any clues about the Jackalope's whereabouts. Players may apply their INV modifiers to rolls for action 1.
-2) Move through the forest. They can attempt to move to a single space, rolling DEX (for stealth) to determine if they make any noise. Players may apply their DEX modifiers to rolls for action 2.
+A Jackaloupe has been spotted in this forest! The players will hunt it down and catch it by using their investigation and sneak skills. The Jackloupe will try its best to not get caught. 
+
+To catch the Jackalope, the players must corner it. This can be achieved by forcing it to run into an area where there is only one path in/out. Players might need to employ this method to catch it, or find another creative solution.
+
+The map consists of a forest background with circles and lines. Circles are connected to other circles via lines. When a line connects two circles, those circles are considered adjacent. Players will occupy circles throughout the mini-game. Any number of players may occupy a single circle at anytime. Players will move through the forest by moving to adjacent circles. The DM will control the Jackaloupe who also moves through the forest in a similar way.
+
+Players start at the bottom of the forest map inside one of the bottom-row circles. The DM chooses a secret location for the Jackalope to start, preferably one near the middle of the map. Starting with the player to the left of the DM and proceeding clockwise around the table, players can take one or no actions. When taking an action they'll choose one of the following two actions: 
+1) Look for clues. They can roll for investigation to see if they spot any clues about the Jackalope's whereabouts, such as footprints or broken branches. Players may apply their INV modifiers to rolls for action 1.
+2) Move through the forest. They can attempt to move to a single adjacent space, rolling DEX (for stealth) to determine if they make any noise. Adjacent spaces are circles connected by a single line. Players may apply their DEX modifiers to rolls for action 2.
 
 ---
 
@@ -49,11 +55,6 @@ The DM will control the Jackalope and uses the following rules for movement in b
 - If another player makes a noise that's loud enough for it to hear, it can move up to three adjacent spaces. This movement must be in a direction that does not move towards either of the two players it heard this round.
 
 On the DM's turn, they can move the Jackalope up to two adjacent spaces in any direction.
-
----
-
-To catch the Jackalope, the players must corner it. This can be achieved by forcing it to run into an area where there is only one path in/out. Players might need to employ this method to catch it, or find another creative solution.
-
 
 Related Items
 -------------
