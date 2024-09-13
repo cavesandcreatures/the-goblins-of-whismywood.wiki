@@ -14,7 +14,7 @@ Upon catching the Jackalope, it should transform into a [Druid](Druid). If the p
 
 Puzzle Rules
 ------------
-Players start at the bottom of the forest map. DM chooses a secret location for the Jackalope to start, preferably one far away from the players, or near if time is short. Play starts with the player to the left of the DM and proceeds clockwise around the table. On a turn, a player can take one of two actions: 
+Players start at the bottom of the forest map. DM chooses a secret location for the Jackalope to start, preferably one far away from the players, or near if time is short. Play starts with the player to the left of the DM and proceeds clockwise around the table. On a turn, a player can take one of two actions, or take no actions: 
 1) Look for clues. They can roll for investigation to see if they spot any clues about the Jackalope's whereabouts. Players may apply their INV modifiers to rolls for action 1.
 2) Move through the forest. They can attempt to move to a single space, rolling DEX (for stealth) to determine if they make any noise. Players may apply their DEX modifiers to rolls for action 2.
 
