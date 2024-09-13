@@ -19,15 +19,23 @@ Players start at the bottom of the forest map. DM chooses a secret location for 
 2) Move through the forest. They can attempt to move to a single space, rolling DEX (for stealth) to determine if they make any noise. Players may apply their DEX modifiers to rolls for action 2.
 
 For action 1, the following outcomes are possible:
+
 1-5: They cannot discern which way the Jackalope went.
+
 6-10: They see a clue which reveals three possible directions of the Jackalope, one of which points directly at the Jackalope.
+
 12-15: They can make out two possible directions of the Jackalope, one of which points directly at the Jackalope.
+
 16-20: They see a clue pointing to the exact direction the Jackalope.
 
 For action 2, the following outcomes are possible:
+
 1-5: They move loudly enough that the Jackalope can hear them from four adjacent spaces away.
+
 2-10: They move loudly enough that the Jackalope can hear them from three adjacent spaces away.
+
 11-15: They are quiet and the Jackalope can only hear them from two adjacent spaces away.
+
 16-20: They make no noise while moving and do not alert the Jackalope.
 
 The DM will control the Jackalope and uses the following rules for movement in between the DM's turns:
