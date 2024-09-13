@@ -3,7 +3,7 @@
 [Ideas](Ideas)
 
 Places
-------
+---
 [Forest](Forest)
 
 [Forest Cave](Forest-Cave)
@@ -19,7 +19,7 @@ Places
 [Taxidermy Shop](Taxidermy-Shop)
 
 NPCs
-----
+---
 [Barkeep](Barkeep)
 
 [Derek the Druid](Derek-the-Druid)
@@ -43,7 +43,7 @@ NPCs
 [Wilbur](Wilbur)
 
 Quests
-------
+---
 [Caves and Creatures](Caves-and-Creatures)
 
 [Cryptid Hunt](Cryptid-Hunt)
@@ -57,7 +57,7 @@ Quests
 [Owlbear Quest](Owlbear-Quest)
 
 Monsters
---------
+---
 [Beholder Eyes](Beholder-Eyes-x10)
 
 [Goblins](Goblins)
@@ -71,12 +71,16 @@ Monsters
 [Owlbear Rug](Owlbear-Rug)
 
 Items
------
+---
 [Mellowberry](Mellowberry)
 
 [Taxman's Timepiece](Taxman's-Timepiece)
 
+Maps
+---
+[Cryptid Forest](Cryptid-Forest)
+
 Resources
----------
+---
 [https://dicegrimorium.com/free-rpg-map-library/](https://dicegrimorium.com/free-rpg-map-library/)
 
