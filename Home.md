@@ -56,8 +56,6 @@ Quests
 
 [Owlbear Quest](Owlbear-Quest)
 
-[Taxman's Timepiece](Taxman's-Timepiece)
-
 Monsters
 --------
 [Beholder Eyes](Beholder-Eyes-x10)
@@ -75,6 +73,8 @@ Monsters
 Items
 -----
 [Mellowberry](Mellowberry)
+
+[Taxman's Timepiece](Taxman's-Timepiece)
 
 Resources
 ---------
