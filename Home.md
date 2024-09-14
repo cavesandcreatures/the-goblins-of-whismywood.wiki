@@ -11,7 +11,7 @@
 Overview
 ---
 
-[Plot and DM Guide](Plot-and-DM-Guide)
+[Getting Started](Getting-Started)
 
 [Ideas](Ideas)
 
