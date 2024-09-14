@@ -1,6 +1,6 @@
 Description
 -----------
-Named "Cuckoo's Perch", honoring the cuckoo clock that hangs over the bar.
+Named "Cuckoo's Perch", honoring the broken cuckoo clock that hangs over the bar. The clock is repaired by McWiki during the day, so that it will be broken again when the time-loop resets. This should be brought to the player's attention at some point.
 
 A sizeable tavern, with lots of tables, a bar, some bedrooms for rent.
 
