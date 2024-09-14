@@ -1,6 +1,6 @@
 # ToDo
 
-- [ ] Write up LGS Basement dungeon, using traps
+- [ ] Write up LGS Basement dungeon + map, using traps
 
 - [ ] Write up LGS Owner NPC/Boss
 
