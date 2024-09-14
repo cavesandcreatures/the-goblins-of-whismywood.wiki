@@ -4,7 +4,7 @@
 
 - [ ] Write up LGS Owner NPC/Boss
 
-- [ ] Write up Owlbear Tipping Quest
+- [ ] Write up Owlbear Tipping Quest + map (generic field at night)
 
 - [ ] Write up Goblin Court flow and possibly lawyer
 
