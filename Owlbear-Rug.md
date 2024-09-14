@@ -9,9 +9,11 @@ Skills and Senses
 -----------------
 Undead
 
-[Perception](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#Perception) +3,
+[_Perception_](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#Perception) +3
 
-[Darkvision](https://www.dndbeyond.com/compendium/rules/basic-rules/monsters#Darkvision) 60 ft., Passive Perception 13
+[_Darkvision_](https://www.dndbeyond.com/compendium/rules/basic-rules/monsters#Darkvision) 60 ft., Passive Perception 13
+
+**Keen Sight and Smell**: The owlbear has advantage on Wisdom ([Perception](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#Perception)) checks that rely on sight or smell.
 
 Behavior
 --------
