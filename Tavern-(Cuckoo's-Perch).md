@@ -16,7 +16,7 @@ NPCs
 
 Quests
 ------
-...
+N/A
 
 Maps
 ----
