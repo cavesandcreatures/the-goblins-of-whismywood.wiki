@@ -6,7 +6,7 @@ A sizeable tavern, with lots of tables, a bar, some bedrooms for rent.
 
 Plot
 ----
-The players will start here, in mid-conversation with [McWiki](McWiki). 
+The players will start here, in mid-conversation with [McWiki](McWiki). McWiki is gushing about how great it is to meet new adventurers, and how it has been so long since someone new came to town, ever since the goblins moved in...
 
 NPCs
 ----
