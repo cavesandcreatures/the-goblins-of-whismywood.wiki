@@ -1,6 +1,6 @@
 Description
 -----------
-
+The owner of the [LGS](LGS), he bartered with a goblin for a piece of the [Timepiece](Timepiece), and now he's using it to try and refurbish his collectibles. Found in the the [LGS Basement](LGS-Basement) at the end of the eponymous quest.
 
 Stats
 -----
