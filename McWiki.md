@@ -10,7 +10,7 @@ A burly, bearded man with a Scottish accent. McWiki is talkative and knows all a
 
 He suspects it has something to do with the Goblins that just moved into town, and feels animosity towards them.
 
-He has seen the kids from the [Local Gaming Shop](Local-Gaming-Shop) playing a die-rolling game in the [Tavern](Tavern) from time to time.
+He has seen the kids from the [Local Gaming Shop](Local-Gaming-Shop) playing a die-rolling game in the [Tavern](Tavern-(Cuckoo's-Perch)) from time to time.
 
 He has flubbed a hunting quest or two with [Taxman](Taxman) since he can't keep quiet in the [Forest](Forest) and scares away the cryptids.
 
