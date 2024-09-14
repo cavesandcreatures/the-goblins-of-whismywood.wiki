@@ -74,7 +74,7 @@ Items
 ---
 [Mellowberry](Mellowberry)
 
-[Taxman's Timepiece](Taxman's-Timepiece)
+[Timepiece Pieces](Timepiece-Pieces)
 
 Maps
 ---
