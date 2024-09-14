@@ -10,7 +10,7 @@ A Half-Orc who doesn't talk much, and is "all business" most of the time.
 
 They run the bar as both barkeep and bouncer, and have trouble working with others, so no one else is employed under them.
 
-They opened the [Tavern](Tavern) years ago, and have kept it running by brewing their own ales and meads.
+They opened the [Tavern](Tavern-(Cuckoo's-Perch)) years ago, and have kept it running by brewing their own ales and meads.
 
 Quotes
 ------
