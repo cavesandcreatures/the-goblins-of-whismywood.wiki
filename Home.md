@@ -1,3 +1,14 @@
+# ToDo
+
+- [ ] Write up LGS Basement dungeon, using traps
+
+- [ ] Write up LGS Owner NPC/Boss
+
+- [ ] Write up Owlbear Tipping Quest
+
+- [ ] Write up Goblin Court flow and possibly lawyer
+
+
 [Plot and DM Guide](Plot-and-DM-Guide)
 
 [Ideas](Ideas)
