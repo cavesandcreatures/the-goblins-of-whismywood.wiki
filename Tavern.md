@@ -1,5 +1,7 @@
 Description
 -----------
+Named "Cuckoo's Perch", honoring the cuckoo clock that hangs over the bar.
+
 A sizeable tavern, with lots of tables, a bar, some bedrooms for rent.
 
 Plot
