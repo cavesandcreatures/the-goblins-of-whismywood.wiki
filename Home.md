@@ -1,4 +1,4 @@
-[Running the Game](Running-the-Game)
+[Plot and DM Guide](Plot-and-DM-Guide)
 
 [Ideas](Ideas)
 
