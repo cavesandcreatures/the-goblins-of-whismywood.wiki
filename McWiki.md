@@ -16,6 +16,7 @@ He has flubbed a hunting quest or two with [Taxman](Taxman) since he can't keep 
 
 Quotes
 ------
+"If ya didn't know any better, you might say everyday in Whimsywood is the same!"
 
 Related Quests
 --------------
