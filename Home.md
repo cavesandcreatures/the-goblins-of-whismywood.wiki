@@ -43,6 +43,8 @@ NPCs
 
 [Harvard Law](Harvard-Law)
 
+[LGS Owner](LGS-Owner)
+
 [Marsh](Marsh)
 
 [McWiki](McWiki)
