@@ -20,7 +20,7 @@ The townspeople aren't happy about it. Each of them is coming up with their own 
 
 Will the players decide to help the townspeople, perhaps even explore the town and get to know its citizens? Or will they decide to help the goblins, partaking in their antics and debauchery?
 
-To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. Every night, after a day of adventuring, they awaken at the Inn, seated at a table and speaking-- mid-sentence-- to the same man. Even players who have died awaken here like nothing happened. Sometimes they have memories of previous days in the town, and sometimes not. How did they get to the Inn? Why do they keep reliving the same day over and over? And why can't they seem to stray too far from the town without disappearing into a mist and awakening the next day at the Inn?
+To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. They're unaware of the time loop created by the shattering of the Timepiece, which has created the [Timepiece pieces](Timepiece-Pieces). To break out of the time loop, they'll have to find the four pieces and someone who can put them backtogether again, or else they'll be stuck forever!
 
 Running the Game
 ----------------
