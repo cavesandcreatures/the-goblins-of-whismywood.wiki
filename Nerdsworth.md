@@ -4,9 +4,13 @@ AC 10, HP 30, SPD 30
 
 STR 8, DEX 5, CON 8, INT 15, WIS 12, CHA 5
 
+Quotes
+---
+"Excelsior!"
+
 Personality
 ---
-An amateur, human artificer with exceptional intelligence, Nerdsworth has accidentally caused the time loop with his timepiece device, and needs help fixing it. Has kind of a high-pitched voice (he's a young man), and a lisp. Nerdy and self-assured, unlike the nerdy, unconfident boys at the LGS.
+An amateur, human artificer with exceptional intelligence, Nerdsworth has accidentally caused the time loop with his timepiece device, and needs help fixing it. Has kind of a high-pitched voice (he's a young man), and a lisp, very much like Conan O'Brien's "nerd voice". Nerdy and self-assured, unlike the nerdy, unconfident boys at the LGS.
 
 Nerdsworth is not great with people. He's a bit arrogant, having had an exceptional intellect compared to his peers in wizard school (he was in Pufflehuff). Emotionally, he's a wreck: he knows he messed up, and he's not sure how to fix it, but he is slowly accepting that he can't do it alone. He can join the party, in which case he can provide invaluable knowledge when they have questions about the time loop.
 
