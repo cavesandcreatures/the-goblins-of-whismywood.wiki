@@ -7,7 +7,7 @@ Start with a harmless trap, one which demonstrates that the basement is laden wi
 
 Maybe a trap that blocks the only known exit?
 
-Skeletons with glyphs on their skulls that need to be placed somewhere to open a door? Putting the skull in the wrong door can trigger a spell such as [arms of hadar](https://www.dndbeyond.com/spells/2311-arms-of-hadar)
+Skeletons with glyphs on their skulls that need to be placed somewhere to open a door? Putting the skull in the wrong door can trigger a spell such as [arms of hadar](https://5e.tools/spells.html#arms%20of%20hadar_phb)
 
 Probably easist to play the dungeon one room at a time instead of all at once. No FOW or revealing future rooms.
 
