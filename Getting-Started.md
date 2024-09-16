@@ -17,7 +17,7 @@ Goblins have ears everywhere, and as their numbers grow, so does their boldness-
 
 Will the players decide to help the townspeople, perhaps even explore the town and get to know its citizens? Or will they decide to help the goblins, partaking in their antics and debauchery?
 
-Oh, and one more thing. To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. They're unaware of the time loop created by the shattering of the [Timepiece](Timepiece), which has created the [Timepiece pieces](Timepiece-Pieces). To break out of the time loop, they'll have to find the four pieces and someone who can put them backtogether again, or else they'll be stuck forever!
+Oh, and one more thing. To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. They're unaware of the time loop created by the shattering of the [Timepiece](Timepiece-Pieces). To break out of the time loop, they'll have to find the four pieces and someone who can put them backtogether again, or else they'll be stuck forever!
 
 Setup
 ---
