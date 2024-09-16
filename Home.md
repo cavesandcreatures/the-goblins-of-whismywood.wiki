@@ -8,6 +8,8 @@
 
 - [ ] Write up Goblin Court flow and possibly lawyer
 
+- [ ] Small rework of taxidermy shop-- maybe consolidate rooms based on map?
+
 Overview
 ---
 
