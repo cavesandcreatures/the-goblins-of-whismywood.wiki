@@ -29,7 +29,7 @@ Places
 
 [Local Gaming Shop](Local-Gaming-Shop)
 
-[LGS Basement](LGS-Basement)
+[Local Gaming Shop Basement](Local-Gaming-Shop-Basement)
 
 [Tavern](Tavern)
 
