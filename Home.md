@@ -25,7 +25,7 @@ Places
 
 [Goblin Jail](Goblin-Jail)
 
-[Goblin Radio Station (KGBN)](Gobin-Radio-Station-(KGBN))
+[TODO Goblin Radio Station (KGBN)](Gobin-Radio-Station-(KGBN))
 
 [Local Gaming Shop](Local-Gaming-Shop)
 
