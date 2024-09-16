@@ -1,4 +1,11 @@
-A dungeon filled with traps, secret passages, small puzzles, skeletons, you name it! Everything that makes dungeons fun.
+Plot
+---
+The basement of the [LGS](Local-Gaming-Shop), herein lies the skeletons of nerds from bygone days, still spending their time creating puzzles and games for trespassers to play. They're all previous owners of the store.
+
+Puzzles
+---
+The Skeletons have constructed various puzzles, but the most nefarious one might be the giant D20 that is made of solid stone and impossible to move without the use of a pulley. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
+
 
 Traps
 ---
