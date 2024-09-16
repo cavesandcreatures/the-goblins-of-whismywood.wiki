@@ -30,3 +30,7 @@ List of Taxidermied Cryptids
 * Yeti Pelt Rug: The thick, white fur of a Yeti transformed into a luxurious rug, symbolizing a hunter's triumph over the legendary snow ape.
 
 * [Chupacabra](https://www.dandwiki.com/wiki/Chupacabra_(5e_Creature)) Mount: The infamous blood-sucking creature, its taxidermied form mounted as a trophy to prove encounters with the legendary beast.
+
+Map
+---
+![Taxidermy Shop](https://github.com/user-attachments/assets/62c48f72-2284-4ce7-9b74-fc75dbeea5b1)
