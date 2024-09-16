@@ -29,6 +29,8 @@ Places
 
 [Local Gaming Shop](Local-Gaming-Shop)
 
+[LGS Basement](LGS-Basement)
+
 [Tavern](Tavern)
 
 [Taxidermy Shop](Taxidermy-Shop)
@@ -68,8 +70,6 @@ Quests
 [Cryptid Hunt](Cryptid-Hunt)
 
 [Goblin Court](Goblin-Court)
-
-[LGS Basement](Cryptid-Hunt)
 
 [Owlbear Tipping](Owlbear-Tipping)
 
