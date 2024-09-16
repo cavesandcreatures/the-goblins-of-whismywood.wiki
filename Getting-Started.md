@@ -11,13 +11,13 @@ If you want to treat this as a one-shot and increase engagement, players could b
 
 DM Plot Knowledge
 ---
-Goblins have moved into the hamelt of Whismywood, and they're outta control! Maybe a month ago the first ones showed up, beligerant and threatening, they moved into a few old houses at the edge of town. Shortly thereafter more showed up, and more, until they developed their own little town, a clunky system of government, and some makeshift shops for their friends.
+Goblins have moved into the hamlet of Whismywood, and they're outta control! Maybe a month ago the first ones showed up, beligerant and threatening, they moved into a few old houses at the edge of town. Shortly thereafter more showed up, and more, until they developed their own little town, a clunky system of government, and some makeshift shops for their friends. They spend all day outside getting drunk, climbing up on the buildings, and just generally causing a rowdy scene.
 
-The townspeople aren't happy about it. Each of them is coming up with their own plan for dealing with the invaders, and some of them are planning a group retaliation. But the goblins have ears everywhere, and as their numbers grow, so does their boldness-- and bizarreness. Any talk about removing the goblins is met with goblin-officiated court precedings, harassment, or worse.
+Goblins have ears everywhere, and as their numbers grow, so does their boldness-- and bizarreness. Any talk about removing the goblins is met with goblin-officiated court precedings, harassment, or worse.
 
 Will the players decide to help the townspeople, perhaps even explore the town and get to know its citizens? Or will they decide to help the goblins, partaking in their antics and debauchery?
 
-To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. They're unaware of the time loop created by the shattering of the Timepiece, which has created the [Timepiece pieces](Timepiece-Pieces). To break out of the time loop, they'll have to find the four pieces and someone who can put them backtogether again, or else they'll be stuck forever!
+Oh, and one more thing. To complicate matters, everyone in the town seems to be stuck in some sort of time loop, including the players. They're unaware of the time loop created by the shattering of the [Timepiece](Timepiece), which has created the [Timepiece pieces](Timepiece-Pieces). To break out of the time loop, they'll have to find the four pieces and someone who can put them backtogether again, or else they'll be stuck forever!
 
 Setup
 ---
