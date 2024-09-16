@@ -1,6 +1,6 @@
 Description
 ---
-Whismywood's town square is humble, and also overrun with goblins. All of the places in town are accessible here, such as the [LGS](LGS) and [Taxman's Lodge](Taxman's Lodge)
+Whismywood's town square is humble, and also overrun with goblins. All of the places in town are accessible here, such as the [LGS](LGS) and [Taxidermy Shop](Taxidermy-Shop)
 
 There's an old fountain which no one has running water: the water in it is still, and it appears that plant life is starting to grow in it.
 
