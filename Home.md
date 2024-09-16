@@ -33,6 +33,8 @@ Places
 
 [Taxidermy Shop](Taxidermy-Shop)
 
+[Town Square](Town-Square)
+
 NPCs
 ---
 [Barkeep](Barkeep)
