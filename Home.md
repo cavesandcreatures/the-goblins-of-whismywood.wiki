@@ -10,6 +10,8 @@
 
 - [ ] Small rework of taxidermy shop-- maybe consolidate rooms based on map?
 
+- [ ] Read up on alignment, backgrounds, and player's classes and races
+
 Overview
 ---
 
