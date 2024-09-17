@@ -39,7 +39,7 @@ Players step into a sticky substance and are stuck. Can have monsters appear or 
 
 Monsters
 ---
-Skeletons(https://5e.tools/bestiary.html#skeleton_mm)
+[Skeletons](https://5e.tools/bestiary.html#skeleton_mm)
 
 
 Maps
