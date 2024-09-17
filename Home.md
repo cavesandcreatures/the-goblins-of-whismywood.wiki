@@ -73,6 +73,8 @@ Quests
 
 [Goblin Court](Goblin-Court)
 
+[Local-Gaming-Shop-Basement](Local-Gaming-Shop-Basement)
+
 [Owlbear Tipping](Owlbear-Tipping)
 
 [Owlbear Quest](Owlbear-Quest)
