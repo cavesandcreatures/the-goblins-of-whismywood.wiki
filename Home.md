@@ -19,23 +19,6 @@ Overview
 
 [Ideas](Ideas)
 
-Places
----
-[Forest](Forest)
-
-[Forest Cave](Forest-Cave)
-
-[Goblin Jail](Goblin-Jail)
-
-[TODO Goblin Radio Station (KGBN)](Gobin-Radio-Station-(KGBN))
-
-[Local Gaming Shop](Local-Gaming-Shop)
-
-[Tavern](Tavern)
-
-[Taxidermy Shop](Taxidermy-Shop)
-
-[Town Square](Town-Square)
 
 NPCs
 ---
@@ -62,6 +45,24 @@ NPCs
 [Taxman](Taxman)
 
 [Wilbur](Wilbur)
+
+Places
+---
+[Forest](Forest)
+
+[Forest Cave](Forest-Cave)
+
+[Goblin Jail](Goblin-Jail)
+
+[TODO Goblin Radio Station (KGBN)](Gobin-Radio-Station-(KGBN))
+
+[Local Gaming Shop](Local-Gaming-Shop)
+
+[Tavern](Tavern)
+
+[Taxidermy Shop](Taxidermy-Shop)
+
+[Town Square](Town-Square)
 
 Quests
 ---
