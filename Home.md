@@ -31,8 +31,6 @@ Places
 
 [Local Gaming Shop](Local-Gaming-Shop)
 
-[Local Gaming Shop Basement](Local-Gaming-Shop-Basement)
-
 [Tavern](Tavern)
 
 [Taxidermy Shop](Taxidermy-Shop)
