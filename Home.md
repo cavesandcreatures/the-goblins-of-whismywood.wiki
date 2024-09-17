@@ -49,7 +49,7 @@ NPCs
 
 [Harvard Law](Harvard-Law)
 
-[LGS Owner](LGS-Owner)
+[Local Gaming Shop Owner](LGS-Owner)
 
 [Marsh](Marsh)
 
