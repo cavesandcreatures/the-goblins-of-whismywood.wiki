@@ -15,4 +15,4 @@ NPCs
 Quests
 ------
 * [Caves and Creatures](Caves-and-Creatures)
-* LGS Basement
+* [LGS Basement](LGE-Basement)
