@@ -108,3 +108,5 @@ Resources
 [5e Tools](https://5e.tools/)
 
 [Roll20 Rules Compendium](https://roll20.net/compendium/dnd5e/BookIndex)
+
+[Book of Challenges](https://anyflip.com/ogyal/zovs)
