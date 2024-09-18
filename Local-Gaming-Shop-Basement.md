@@ -6,9 +6,7 @@ Room 1
 ---
 "The players walk down the stairs from the [LGS](Local-Gaming-Shop) and enter a dark, stone room, lit only by the light from the open door. Empty storage boxes litter the corners and walls of the room. A few mice scurry about, but otherwise the room is unremarkable."
 
-TODO mechanics of the secret door
-
-There is a secret door that the players can discover. The mice can help lead the players to discover a secret door in the room when they scurry under it. Likewise, players might feel a cold breeze coming from the cracks of the secret door.
+There is a tapestry against one of the walls, concealing a passage down into the next room. The mice can help lead the players to discover the passage when they scurry behind the tapestry. Likewise, players might feel a cold breeze coming from behind it.
 
 Room 2
 ---
