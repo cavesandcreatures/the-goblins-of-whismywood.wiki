@@ -2,14 +2,25 @@ Plot
 ---
 The basement of the [LGS](Local-Gaming-Shop), herein lies the skeletons of nerds from bygone days, still spending their time creating puzzles and games for trespassers to play. They're all previous owners of the store.
 
-Puzzles
+Room 1
 ---
+"The players walk down the stairs from the [LGS](Local-Gaming-Shop) and enter a dark, stone room, lit only by the light from the open door. Empty storage boxes litter the corners and walls of the room. A few mice scurry about, but otherwise the room is unremarkable."
+
+TODO mechanics of the secret door
+
+There is a secret door that the players can discover. The mice can help lead the players to discover a secret door in the room when they scurry under it. Likewise, players might feel a cold breeze coming from the cracks of the secret door.
+
+Room 2
+---
+"Four torches light the room, two on each of the left and right walls. The far wall of the room contains an alter covered in thick, alabaster wax. Three candle wicks peek out from the top of the melted, waxy foothills that cover the length of the table. In the center of room is a large, conical structure, whose purpose is not obvious. 
+
+The players will most like debate whether they should light the candles or not. A preception check reveals it would appear as though these candles have been lit before, and many times, but that's also obvious from the amount of melted wax on the table.
+
 The Skeletons have constructed various puzzles, but the most nefarious one might be the giant D20 that is made of solid stone and impossible to move without the use of a pulley. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
 
 
 Traps
 ---
-
 - Start with a harmless trap, one which demonstrates that the basement is laden with traps
 
 - Maybe a trap that blocks the only known exit?
