@@ -78,6 +78,10 @@ Quests
 
 [Owlbear Quest](Owlbear-Quest)
 
+Puzzles
+---
+[Giant D20](Die-Puzzle)
+
 Monsters
 ---
 [Beholder Eyes](Beholder-Eyes-x10)
