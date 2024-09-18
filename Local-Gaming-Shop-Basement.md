@@ -12,9 +12,11 @@ Room 2
 ---
 "Four torches light the room, two on each of the left and right walls. The far wall of the room contains an alter covered in thick, alabaster wax. Three candle wicks peek out from the top of the melted, waxy foothills that cover the length of the table. In the center of room is a large, conical structure, whose purpose is not obvious."
 
-The players will most like debate whether they should light the candles or not. A preception check reveals it would appear as though these candles have been lit before, and many times, but that's also obvious from the amount of melted wax on the table.
+The players will most like debate whether they should light the candles or not. A preception check reveals it would appear as though these candles have been lit before, and many times, but that's also obvious from the amount of melted wax on the table. If they do light the candles, the candles go out after a few moments, or at least long enough to light them all at once. However, lighting them all at once does nothing.
 
-The Skeletons have constructed various puzzles, but the most nefarious one might be the giant D20 that is made of solid stone and impossible to move without the use of a pulley. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
+One of the torches is a secret lever. If the players are having trouble finding it, they can investigate the room or make a preception check to see that the switch is slightly different than the others, or that he conical structure has an arrow on it pointing to the switch. Attempting to take the torch out of the wall will activate the lever, releasing three [skeletons](https://5e.tools/bestiary.html#skeleton_mm) from the ceiling who land on the conic structure. As they assemble, the players get a chance to react. Once assembled, the skeletons will attack. Beating them shouldn't be too tough, and once the last skeleton is destroyed, its head should pop off and land on a torch, revealing that there is a cryptic symbol carved into the back of its head, and now projecting onto the floor. Show the players one of the [die puzzle symbols](Die-Puzzle). 
+
+The Skeletons have constructed a contraption, but the most nefarious one might be the giant D20 that is made of adamantine and impossible to move without the use of a pulley. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
 
 
 Traps
