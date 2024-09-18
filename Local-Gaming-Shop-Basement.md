@@ -12,7 +12,7 @@ There is a secret door that the players can discover. The mice can help lead the
 
 Room 2
 ---
-"Four torches light the room, two on each of the left and right walls. The far wall of the room contains an alter covered in thick, alabaster wax. Three candle wicks peek out from the top of the melted, waxy foothills that cover the length of the table. In the center of room is a large, conical structure, whose purpose is not obvious. 
+"Four torches light the room, two on each of the left and right walls. The far wall of the room contains an alter covered in thick, alabaster wax. Three candle wicks peek out from the top of the melted, waxy foothills that cover the length of the table. In the center of room is a large, conical structure, whose purpose is not obvious."
 
 The players will most like debate whether they should light the candles or not. A preception check reveals it would appear as though these candles have been lit before, and many times, but that's also obvious from the amount of melted wax on the table.
 
@@ -58,3 +58,10 @@ Maps
 https://www.reddit.com/r/dndmaps/comments/sfpkiy/basement_of_a_house/
 
 [Refernce for dungeon traps](https://annarchive.com/files/Grimtooth%27s%20Traps.pdf)
+
+![LGS-Basement1](https://github.com/user-attachments/assets/4d644fb5-8667-4338-91d0-a422ca6dceb4)
+
+![LGS-Basement2](https://github.com/user-attachments/assets/635b63b1-33b4-487e-b88f-26ad1677ed56)
+
+
+
