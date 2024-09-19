@@ -67,5 +67,4 @@ https://www.reddit.com/r/dndmaps/comments/sfpkiy/basement_of_a_house/
 
 ![LGS-Basement2](https://github.com/user-attachments/assets/635b63b1-33b4-487e-b88f-26ad1677ed56)
 
-
-
+![LGS-Basement3](https://github.com/user-attachments/assets/4ed3d9ba-2747-4fc8-9c3b-5ea3231498ef)
