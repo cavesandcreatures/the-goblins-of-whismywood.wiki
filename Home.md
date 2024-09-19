@@ -103,6 +103,7 @@ Items
 [Mellowberry](Mellowberry)
 
 [LGS Owner Timepiece](LGS-Owner-Timepiece)
+[Taxman's Timepiece](Taxman's-Timepiece)
 
 [Timepiece Pieces](Timepiece-Pieces)
 
