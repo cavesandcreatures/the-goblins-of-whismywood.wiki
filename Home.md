@@ -102,6 +102,8 @@ Items
 ---
 [Mellowberry](Mellowberry)
 
+[LGS Owner Timepiece](LGS-Owner-Timepiece)
+
 [Timepiece Pieces](Timepiece-Pieces)
 
 Maps
