@@ -1,0 +1,1 @@
+Allows the possessor to manipulate time from the recent past, just enough to redo any role ala Inspiration.
