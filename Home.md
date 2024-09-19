@@ -2,8 +2,6 @@
 
 - Write up D20 puzzle
 
-- Flesh out Caves and Creatures -- prolly just one boss battle and obvious traps
-
 - Write up Owlbear Tipping Quest + map (generic field at night)
 
 - Write up Goblin Court flow and possibly lawyer
