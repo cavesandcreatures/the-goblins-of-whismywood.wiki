@@ -4,7 +4,7 @@
 
 - [ ] Write up LGS Owner NPC/Boss
 
-- [ ] Flesh out Caves and Creatures -- prolly just one boss battle
+- [ ] Flesh out Caves and Creatures -- prolly just one boss battle and obvious traps
 
 - [ ] Write up Owlbear Tipping Quest + map (generic field at night)
 
