@@ -20,8 +20,11 @@ The players will most like debate whether they should light the candles or not. 
 
 One of the torches is a secret lever. If the players are having trouble finding it, they can investigate the room or make a preception check to see that the switch is slightly different than the others, or that he conical structure has an arrow on it pointing to the switch. Attempting to take the torch out of the wall will activate the lever, releasing three [skeletons](https://5e.tools/bestiary.html#skeleton_mm) from the ceiling who land on the conic structure. As they assemble, the players get a chance to react. Once assembled, the skeletons will attack. Beating them shouldn't be too tough, and once the last skeleton is destroyed, its head should pop off and land on a torch, revealing that there is a cryptic symbol carved into the back of its head, and now projecting onto the floor. Show the players one of the [D20 Puzzle Symbols](D20-Puzzle). 
 
-The Skeletons have constructed a contraption, but the most nefarious one might be the giant D20 that is made of adamantine and impossible to move without the use of a pulley. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
+The Skeletons have constructed a contraption that rolls a giant, adamantine D20. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
 
+Room 3
+---
+Boss room! The [LGS Owner](LGS-Owner) is chilling in here, attempting to refurbish various toys, collectibles, and games using his piece of the [timepiece](LGS-Owner's-Timepiece).
 
 Traps
 ---
