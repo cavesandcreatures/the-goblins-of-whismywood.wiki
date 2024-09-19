@@ -4,6 +4,8 @@
 
 - [ ] Write up LGS Owner NPC/Boss
 
+- [ ] Flesh out Caves and Creatures -- prolly just one boss battle
+
 - [ ] Write up Owlbear Tipping Quest + map (generic field at night)
 
 - [ ] Write up Goblin Court flow and possibly lawyer
