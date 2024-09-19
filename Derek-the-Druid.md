@@ -8,7 +8,7 @@ STR 10, DEX 12, CON 13, INT 12, WIS 15, CHA 11
 
 Personality
 ---
-Sounds like Rex Harrison from Dr. Dolittle, or maybe Hugh Grant from Paddington 2. A little frantic and eccentric though, seems to be better with animals than with people.
+Sounds like Rex Harrison from Dr. Dolittle, or maybe Hugh Grant from Paddington 2. A little frantic and eccentric though, seems to be better with animals than with people. Takes on the form a Jackaloupe, which is most likely how the players will first encounter him.
 
 Will only transform back into a human if cornered during the [Cryptid Hunt](cryptid-hunt). Once transformed, he begs the party not to capture him, explaining that the [Taxman](taxman) will kill him if he ever catches him in an animal shape, and that he has some sort of strange, magical object which allows him to reanimate dead animals, including his taxidermied prizes. He's horrified by this, and scared that he'll end up like them.
 
