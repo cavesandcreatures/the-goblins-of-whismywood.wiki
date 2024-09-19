@@ -1,18 +1,16 @@
 # ToDo
 
-- [ ] Write up LGS Basement dungeon + map, using traps
+- Write up D20 puzzle
 
-- [x] Write up LGS Owner NPC/Boss
+- Flesh out Caves and Creatures -- prolly just one boss battle and obvious traps
 
-- [ ] Flesh out Caves and Creatures -- prolly just one boss battle and obvious traps
+- Write up Owlbear Tipping Quest + map (generic field at night)
 
-- [ ] Write up Owlbear Tipping Quest + map (generic field at night)
+- Write up Goblin Court flow and possibly lawyer
 
-- [ ] Write up Goblin Court flow and possibly lawyer
+- Small rework of taxidermy shop-- maybe consolidate rooms based on map?
 
-- [ ] Small rework of taxidermy shop-- maybe consolidate rooms based on map?
-
-- [ ] Read up on alignment, backgrounds, and player's classes and races
+- Read up on alignment, backgrounds, and player's classes and races
 
 Overview
 ---
