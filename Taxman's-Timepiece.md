@@ -1,0 +1,1 @@
+A piece of the shattered [Timepiece](Timepiece), this one allows its possessor to animate any inanimate object or creature, ala Animate Dead or Animate Objects.
