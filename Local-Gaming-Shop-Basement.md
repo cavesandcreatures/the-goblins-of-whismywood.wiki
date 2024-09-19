@@ -24,7 +24,7 @@ The Skeletons have constructed a contraption that rolls a giant, adamantine D20.
 
 Room 3
 ---
-Boss room! The [LGS Owner](LGS-Owner) is chilling in here, attempting to refurbish various toys, collectibles, and games using his piece of the [timepiece](LGS-Owner-Timepiece).
+Boss room! The [LGS Owner](LGS-Owner) is chilling in here, attempting to refurbish various toys, collectibles, and games using his piece of the [timepiece](LGS-Owner-Timepiece). The room has a bedroom and eating area, and is packed full of LGS paraphernalia along all the walls. The players can interact with the owner and fight him for his timepiece.
 
 Traps
 ---
