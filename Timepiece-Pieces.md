@@ -13,3 +13,5 @@ Each piece consists of an intricate network of gold cogs and wheels, impossibly 
 Ability
 ---
 Anyone in possession or near one of the four pieces of the timepiece is no longer affected by the time-loop. They'll be able to retain memories from each day to the next, but they'll still be interacting the townsfolk who are stuck in it. They're basically Bill Murray in "Groundhogs Day".
+
+Each timepiece has a unique, powerful ability. Using it repeatedly will harm its possessor and sometimes those around them, similar to [Wish](https://5e.tools/spells.html#wish_phb).
