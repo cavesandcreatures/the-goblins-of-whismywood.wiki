@@ -22,6 +22,8 @@ One of the torches is a secret lever. If the players are having trouble finding 
 
 The Skeletons have constructed a contraption that rolls a giant, adamantine D20. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
 
+TODO: What sort of traps does the D20 activate? maybe sorta like the Deck of Many Things?
+
 Room 3
 ---
 Boss room! The [LGS Owner](LGS-Owner) is chilling in here, attempting to refurbish various toys, collectibles, and games using his piece of the [timepiece](LGS-Owner-Timepiece). The room has a bedroom and eating area, and is packed full of LGS paraphernalia along all the walls. The players can interact with the owner and fight him for his timepiece.
