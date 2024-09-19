@@ -2,6 +2,10 @@ Plot
 ---
 The basement of the [LGS](Local-Gaming-Shop), herein lies the skeletons of nerds from bygone days, still spending their time creating puzzles and games for trespassers to play. They're all previous owners of the store.
 
+Motivation
+---
+Curiosity might be the primary motivator for the players to explore this room, but also they should have reason to talk to the [LGS Owner](LGS-Owner)
+
 Room 1
 ---
 "The players walk down the stairs from the [LGS](Local-Gaming-Shop) and enter a dark, stone room, lit only by the light from the open door. Empty storage boxes litter the corners and walls of the room. A few mice scurry about, but otherwise the room is unremarkable."
