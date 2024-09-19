@@ -4,7 +4,7 @@ Norman
 
 Human Rogue - level 3
 
-Arcane Trickster archetype
+[Arcane Trickster](https://5e.tools/classes.html#artificer_tce) archetype
 
 ---
 
