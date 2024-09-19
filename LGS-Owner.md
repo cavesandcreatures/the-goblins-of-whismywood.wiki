@@ -1,7 +1,9 @@
 Stats
 ---
 Norman
+
 Human Rogue - level 3
+
 Arcane Trickster archetype
 
 STR 9, DEX 10, CON 13, INT 12, WIS 5, CHA 5
