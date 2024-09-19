@@ -2,7 +2,7 @@
 
 - [ ] Write up LGS Basement dungeon + map, using traps
 
-- [ ] Write up LGS Owner NPC/Boss
+- [x] Write up LGS Owner NPC/Boss
 
 - [ ] Flesh out Caves and Creatures -- prolly just one boss battle and obvious traps
 
