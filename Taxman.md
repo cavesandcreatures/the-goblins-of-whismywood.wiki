@@ -25,4 +25,4 @@ Wants a new cryptid for his collection. Players can bring the taxidermist the [J
 
 Rewards
 ---
-??????
+[Taxman's Timepiece](Taxman's-Timepiece)
