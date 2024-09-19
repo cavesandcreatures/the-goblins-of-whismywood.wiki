@@ -4,7 +4,7 @@ The basement of the [LGS](Local-Gaming-Shop), herein lies the skeletons of nerds
 
 Motivation
 ---
-Curiosity might be the primary motivator for the players to explore this room, but also they should have reason to talk to the [LGS Owner](LGS-Owner)
+Curiosity might be the primary motivator for the players to explore this room, but also they should have reason to talk to the [LGS Owner](LGS-Owner). The kids in the LGS playing CnC might be able to persuade the players to find the owner, suspecting that he's in the basement, but they're not allowed to go down there. [McWiki](McWiki) might be able to help with this as well, hoping to bring the LGS back to normal and attract tourism in Whimsywood.
 
 Room 1
 ---
