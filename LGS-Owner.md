@@ -1,5 +1,6 @@
 Stats
 ---
+Norman
 Human Rogue - level 3
 Arcane Trickster archetype
 
