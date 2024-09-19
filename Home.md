@@ -82,7 +82,7 @@ Quests
 
 Puzzles
 ---
-[Giant D20](Die-Puzzle)
+[D20 Puzzle](D20-Puzzle)
 
 Monsters
 ---
