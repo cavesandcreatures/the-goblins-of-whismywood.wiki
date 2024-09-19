@@ -12,7 +12,9 @@ STR 9, DEX 10, CON 13, INT 12, WIS 5, CHA 5
 
 AC 10, HP 30, SPD 20
 
-Cantrips: Mage Hand, Fire Bolt, Mending
+Cantrips: [Mage Hand](https://5e.tools/spells.html#mage%20hand_phb), [Fire Bolt](https://5e.tools/spells.html#fire%20bolt_phb), [Mending](https://5e.tools/spells.html#mending_phb)
+
+1st Level Spells: [Tasha's Hideous Laughter](https://5e.tools/spells.html#tasha's%20hideous%20laughter_phb), [Magic Missle](https://5e.tools/spells.html#magic%20missile_phb)
 
 Description
 ---
