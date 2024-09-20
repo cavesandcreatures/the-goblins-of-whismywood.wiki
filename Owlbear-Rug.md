@@ -1,9 +1,9 @@
 Stats
 ---
 
-AC 5, HP 15, SPD 5
+AC 5, HP 10, SPD 5
 
-STR 20, DEX 12, CON 17, INT 3, WIS 12, CHA 7
+STR 10, DEX 15, CON 5, INT 3, WIS 2, CHA 2
 
 Skills and Senses
 -----------------
