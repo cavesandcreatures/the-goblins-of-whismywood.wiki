@@ -1,16 +1,19 @@
 Plot
-----
+---
 Run by the ["Taxman"](Taxman), it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give the [Cyptid Hunt Quest](cryptid-hunt) to find a cryptid in the [Forest](forest), which turns out to be a [Druid Shapeshifter](druid).
 
 Setting
--------
-The Taxidermy shop is dimmly lit, casting an unsettling mood amongst the stuffed creatures on display. Animal heads line the walls along the ceiling, and tables display various creatures. There's hardly any room in the main room to move around without bumping into something that has been stuffed or mounted to the wall.
+---
+The taxidermy shop is dimmly lit, casting an unsettling mood throughout the building, even in the daytime. Various animal heads line the walls and the beams on the ceiling, and tables and stands display various creatures. There's hardly any room to move around without bumping into something that has been stuffed or mounted.
 
-There is a second room which players will have to earn the right to enter, after interacting with the owner.
+Most of the animals are common enough: rodents, birds, and lizards of all shapes and sizes. However there are strange animals here to, such as a [displacer beast](https://5e.tools/bestiary.html#displacer%20beast_mm), an [owlbear](https://5e.tools/bestiary.html#owlbear_mm), the head of a [griffon](https://5e.tools/bestiary.html#griffon_mm) (or maybe just a bald eagle?), the head of a [green dragon wyrmling](https://5e.tools/bestiary.html#green%20dragon%20wyrmling_mm), and more. The floor has an owlbear-skin rug.
 
+Encounter
+---
+If the party begins a fight with the Taxman, he will utilize his [timepiece](Taxman's-Timepiece)
 
-List of Taxidermied Monsters
-----------------------------
+Taxidermied Monsters
+---
 * [Mimic](Mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
 
 * [Griffon Head](griffon-head) Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
@@ -22,7 +25,7 @@ List of Taxidermied Monsters
 * [Dragonling](https://roll20.net/compendium/dnd5e/Red%20Dragon%20Wyrmling#content) Trophy: A small taxidermied version of a dragon, mounted on a wooden plaque as a display of a brave adventurer's triumph over a wyrmling.
 
 List of Taxidermied Cryptids
-----------------------------
+---
 * Loch Ness Monster Head: A preserved head of the Loch Ness Monster, displayed in a grand hall as a symbol of a sailor's conquest over the mythical lake creature.
 
 * [Bigfoot](https://www.dndbeyond.com/monsters/17096-yeti) Bust: A massive bust of the elusive Bigfoot, its eyes capturing the mystery and majesty of the creature said to roam the wilderness.
