@@ -62,4 +62,7 @@ N/A
 
 Maps
 ---
-[Cryptid Forest](Cryptid-Forest)
+
+![ForestEncounter3Public](https://github.com/user-attachments/assets/0c3012b6-77a5-47c8-aa93-dfb138da7eee)
+
+![Cryptid-Hunt](https://github.com/user-attachments/assets/2478eec2-e373-4182-9bc9-fe2db8b8bdb1)
