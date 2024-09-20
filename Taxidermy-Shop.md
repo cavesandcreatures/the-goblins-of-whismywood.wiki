@@ -10,12 +10,10 @@ Most of the animals are common enough: rodents, birds, and lizards of all shapes
 
 Encounter
 ---
-If the party begins a fight with the Taxman, he will utilize his [timepiece](Taxman's-Timepiece)
+If the party begins a fight with the Taxman, he will utilize his [timepiece](Taxman's-Timepiece) to reanimate some of the trophies. The party will have to fight those to get to the Taxman, or remove the timepiece from him to break the spell.
 
 Taxidermied Monsters
 ---
-* [Mimic](Mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
-
 * [Griffon Head](griffon-head) Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
 * [Beholder Eye Collection](beholder-eyes-x10): A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
