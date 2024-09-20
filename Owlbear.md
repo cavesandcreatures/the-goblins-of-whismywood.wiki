@@ -12,12 +12,6 @@ Skills and Senses
 
 **Keen Sight and Smell**: The owlbear has advantage on Wisdom ([Perception](https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores#Perception)) checks that rely on sight or smell.
 
-Plot
----
-The owlbear hates the goblins, therefore could be tempted to fight with the party against the goblins at some point.
-
-IDEA: the owlbear has encountered the timepiece, but is somehow immune to the nightly memory-wipe. It can remember when it had the timepiece in its possession (or it currently still has it, if we want to make this into a quest), and longs to keep it because life is so much easier when everything resets everyday; food is always in the same place, avoiding goblins is easy.
-
 Attacks
 ---
 **Multiattack**: The owlbear makes two attacks: one with its beak and one with its claws. If the owlbear is sleepy, it will make the second attack with disadvantage.
@@ -25,3 +19,9 @@ Attacks
 **Beak**: Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (1d10 + 5) piercing damage.
 
 **Claws**: Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage.
+
+Plot
+---
+The owlbear hates the goblins, therefore could be tempted to fight with the party against the goblins at some point.
+
+IDEA: the owlbear has encountered the timepiece, but is somehow immune to the nightly memory-wipe. It can remember when it had the timepiece in its possession (or it currently still has it, if we want to make this into a quest), and longs to keep it because life is so much easier when everything resets everyday; food is always in the same place, avoiding goblins is easy.
