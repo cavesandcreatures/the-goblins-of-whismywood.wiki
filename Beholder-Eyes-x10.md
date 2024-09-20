@@ -13,5 +13,7 @@ The eyes roll around to move. One random eye will shoot at a nearby character pe
 Attack
 ------
 See the following chart to determine which eye uses which ability (can be decided randomly). Scale the DC and damage/effects to match the player's level, as these attacks are quite powerful:
-[beholder_eyes.pdf](https://github.com/user-attachments/files/17067962/beholder_eyes.pdf)
+
+![Beholder-Eyes](https://github.com/user-attachments/assets/11535bfd-90fb-45ba-97cd-4b878a528ab0)
+
 
