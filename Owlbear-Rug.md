@@ -21,4 +21,4 @@ Since it doesn't have any bones (besides a skull), it just has to fold itself up
 
 Attack
 ------
-_Beak_: Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (1d10 + 5) piercing damage.
+_Beak_: Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (1d6 + 2) piercing damage.
