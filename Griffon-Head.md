@@ -1,7 +1,7 @@
 Stats
 ---
 
-AC 12, HP 20, SPD 10
+AC 12, HP 10, SPD 10
 
 STR 6, DEX 5, CON 5, INT 2, WIS 4, CHA 2
 
