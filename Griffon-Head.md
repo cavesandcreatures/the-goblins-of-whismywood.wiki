@@ -9,7 +9,7 @@ Undead
 
 Behavior
 --------
-Since it is just the head-- connected to piece of wood so as to be displayed-- it has to drag itself around by it's beak.
+Since it is just the head connected to piece of wood so as to be displayed, it has to drag itself around by it's beak.
 
 Skills and Senses
 -----------------
