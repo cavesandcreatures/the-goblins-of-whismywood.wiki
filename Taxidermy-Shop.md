@@ -8,6 +8,8 @@ The taxidermy shop is dimmly lit, casting an unsettling mood throughout the buil
 
 Most of the animals are common enough: rodents, birds, and lizards of all shapes and sizes. However there are strange animals here to, such as a [displacer beast](https://5e.tools/bestiary.html#displacer%20beast_mm), an [owlbear](https://5e.tools/bestiary.html#owlbear_mm), the head of a [griffon](https://5e.tools/bestiary.html#griffon_mm) (or really big bald eagle?), the head of a [green dragon wyrmling](https://5e.tools/bestiary.html#green%20dragon%20wyrmling_mm), and a collection of [beholder eyes](https://5e.tools/bestiary.html#beholder_mm). The floor has an owlbear-skin rug.
 
+The Taxman has a secret room where he keeps taxidermied cryptids. By rolling back the owlbear-head rug and opening a door in the floor, the players can follow him down to a small basement where he lights a lantern and shows off his creepy collection of rare, one-of-kind animals that he has caught and stuffed.
+
 Encounter
 ---
 If the party begins a fight with the Taxman, he will utilize his [timepiece](Taxman's-Timepiece) to reanimate some of the trophies. The party will have to fight those to get to the Taxman, or remove the timepiece from him to break the spell.
@@ -24,7 +26,7 @@ Taxidermied Monsters Stats
 
 Taxidermied Cryptids
 ---
-* Loch Ness Monster Head: A preserved head of the Loch Ness Monster, displayed in a grand hall as a symbol of a sailor's conquest over the mythical lake creature.
+* [Loch Ness Monster Head](https://www.5esrd.com/gamemastering/monsters-foes/mythological-and-historical-figures/loch-ness-monster/): A preserved head of the Loch Ness Monster, displayed in a grand hall as a symbol of a sailor's conquest over the mythical lake creature.
 
 * [Bigfoot](https://www.dndbeyond.com/monsters/17096-yeti) Bust: A massive bust of the elusive Bigfoot, its eyes capturing the mystery and majesty of the creature said to roam the wilderness.
 
