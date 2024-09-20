@@ -20,7 +20,7 @@ Taxidermied Monsters Stats
 
 * [Owlbear Rug](owlbear-rug): The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
 
-* [Dragonling](https://roll20.net/compendium/dnd5e/Red%20Dragon%20Wyrmling#content) Trophy: A small taxidermied version of a dragon, mounted on a wooden plaque as a display of a brave adventurer's triumph over a wyrmling.
+* [Green Dragon Wyrmling bust](green-dragon-bust): the head of a small, green dragon. Its poison sacs have been removed for safety concerns.
 
 List of Taxidermied Cryptids
 ---
