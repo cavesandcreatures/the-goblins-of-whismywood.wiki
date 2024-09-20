@@ -22,3 +22,8 @@ Helpful Skills
 
 [Animal Friendship](https://roll20.net/compendium/dnd5e/Spells:Animal%20Friendship#content)
 
+Maps
+---
+![Forest-Wilderness-Vol6-Gridded-22x33-MapNight](https://github.com/user-attachments/assets/854feb5a-d750-441b-a7e6-a1d2696a118d)
+
+![Forest-Wilderness-Vol6-Gridded-22x33-MapPublic](https://github.com/user-attachments/assets/6b9822d6-d12d-4c35-8275-a5e29dd06c66)
