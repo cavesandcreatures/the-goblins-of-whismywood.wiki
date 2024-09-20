@@ -33,4 +33,4 @@ List of Taxidermied Cryptids
 
 Map
 ---
-![Taxidermy Shop](https://github.com/user-attachments/assets/62c48f72-2284-4ce7-9b74-fc75dbeea5b1)
+![Taxidermy Shop crop](https://github.com/user-attachments/assets/388934f8-4cbb-4b1f-bc91-a37568030b1b)
