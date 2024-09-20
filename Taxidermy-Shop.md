@@ -22,7 +22,7 @@ Taxidermied Monsters Stats
 
 * [Green Dragon Wyrmling bust](green-dragon-bust): the head of a small, green dragon. Its poison sacs have been removed for safety concerns.
 
-List of Taxidermied Cryptids
+Taxidermied Cryptids
 ---
 * Loch Ness Monster Head: A preserved head of the Loch Ness Monster, displayed in a grand hall as a symbol of a sailor's conquest over the mythical lake creature.
 
