@@ -2,8 +2,6 @@
 
 - Write up D20 puzzle
 
-- Write up Owlbear Tipping Quest + map (generic field at night)
-
 - Write up Goblin Court flow and possibly lawyer
 
 - Read up on alignment, backgrounds, and player's classes and races
