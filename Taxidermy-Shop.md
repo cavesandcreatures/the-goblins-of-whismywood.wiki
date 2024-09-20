@@ -8,7 +8,7 @@ The taxidermy shop is dimmly lit, casting an unsettling mood throughout the buil
 
 Most of the animals are common enough: rodents, birds, and lizards of all shapes and sizes. However there are strange animals here to, such as a [displacer beast](https://5e.tools/bestiary.html#displacer%20beast_mm), an [owlbear](https://5e.tools/bestiary.html#owlbear_mm), the head of a [griffon](https://5e.tools/bestiary.html#griffon_mm) (or really big bald eagle?), the head of a [green dragon wyrmling](https://5e.tools/bestiary.html#green%20dragon%20wyrmling_mm), and a collection of [beholder eyes](https://5e.tools/bestiary.html#beholder_mm). The floor has an owlbear-skin rug.
 
-The Taxman has a secret room where he keeps taxidermied cryptids. By rolling back the owlbear-head rug and opening a door in the floor, the players can follow him down to a small basement where he lights a lantern and shows off his creepy collection of rare, one-of-kind animals that he has caught and stuffed.
+The Taxman has a secret room where he keeps taxidermied cryptids. By rolling back the owlbear-head rug and opening a door in the floor, the players can follow him down to a small basement where he lights a lantern and shows off his creepy collection of rare, one-of-kind animals that he has caught and stuffed. He can bestow a [quest](cryptid-hunt) to catch a jackaloupe.
 
 Encounter
 ---
