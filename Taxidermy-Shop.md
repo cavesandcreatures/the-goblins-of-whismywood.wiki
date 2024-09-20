@@ -12,7 +12,7 @@ Encounter
 ---
 If the party begins a fight with the Taxman, he will utilize his [timepiece](Taxman's-Timepiece) to reanimate some of the trophies. The party will have to fight those to get to the Taxman, or remove the timepiece from him to break the spell.
 
-Taxidermied Monsters
+Taxidermied Monsters Stats
 ---
 * [Griffon Head](griffon-head) Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
