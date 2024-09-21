@@ -52,7 +52,7 @@ Places
 
 [Local Gaming Shop](Local-Gaming-Shop)
 
-[Tavern](Tavern)
+[Tavern (Cuckoo's Perch)](Tavern-(Cuckoo's-Perch))
 
 [Taxidermy Shop](Taxidermy-Shop)
 
