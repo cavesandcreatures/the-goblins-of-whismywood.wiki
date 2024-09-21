@@ -2,7 +2,7 @@ Stats
 -----
 STR 8, DEX 14, CON 10, INT 10, WIS 8, CHA 8
 
-AC 15, HP 7, SPD 30
+AC 10, HP 7, SPD 30
 
 Skills and Senses
 -----------------
