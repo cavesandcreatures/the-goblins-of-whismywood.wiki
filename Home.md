@@ -1,7 +1,5 @@
 # ToDo
 
-- Write up D20 puzzle
-
 - Write up Goblin Court flow and possibly lawyer
 
 - Read up on alignment, backgrounds, and player's classes and races
