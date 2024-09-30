@@ -1,0 +1,1 @@
+Rogue with the power to turn into a cat, who steals
