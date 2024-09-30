@@ -1,6 +1,18 @@
 Description
 -----------
-Goblin judge of [Goblin Court](Goblin-Court). Overweight, talks with the "fat voice" that adds "b"s to everything, and uses a cockney accent just like all the other goblins. Is not very familiar with formal court procedings, but went to a human courtroom once and pieced together some context and buzz words from what he saw there. Runs his court room in a corrupt fashion, favoring the goblin prosecutors in every case. Can be outsmarted with help from [Harvard Law](Harvard-Law).
+Goblin judge of [Goblin Court](Goblin-Court). Overweight, talks with the "fat voice" that adds "b"s to everything, and uses a cockney accent just like all the other goblins. Is not very familiar with formal court procedings, but went to a human courtroom once and pieced together some context and buzz words from what he saw there. Runs his court room in a corrupt fashion, favoring the goblin prosecutors in every case. 
+
+Can be outsmarted with help from [Harvard Law](Harvard-Law).
+
+Marsh has one of the [timepiece pieces](Marsh's-Timepiece) ornamentally slung around his neck. He can use it to sober up any of the goblins in town, allowing them to fight with normal stats instead of with disadvantage. Players will most likely not want to start a fight with the goblins, seeing as there are so many, and one of the tenants of this campaign is that there are always an overwhelming amount of goblins in town at any given time. They'll have to find some other way of getting the necklace from Marsh.
+
+During the day, Marsh is typically asleep. His use of the timepiece let's him skip the hangover from previous night's partying, and the players might observe this if they encounter him after he has woken up, or if they encouter the goblins waking him up.
+
+Marsh can be bargained with, and the players could come up with some sort of trade for Marsh's timepiece. He's into power, wealth, and other stuff like that. Some goblins could be convinced to try and usurp Marsh, or steal his timepiece and trade it to the players.
+
+Motivations
+---
+Power, wealth, and parties
 
 Stats
 -----
