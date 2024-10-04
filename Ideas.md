@@ -5,3 +5,5 @@
 - Increasing player interaction can be as simple as having players act out behavior that reflects the roll they made. e.g. "you rolled a 1, show me the worst charismatic performance you can"
 
 -  Each quest should have something for each player to do
+
+- What would a DnD Ren Faire look like?
