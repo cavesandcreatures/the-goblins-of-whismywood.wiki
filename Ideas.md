@@ -7,3 +7,10 @@
 -  Each quest should have something for each player to do
 
 - What would a DnD Ren Faire look like?
+
+- Once the goblin problem is resolved, players can help rebuild the town. They can go on quests to find the previous inhabitants and convince them to come back, or they can assist with new shop owners and laborers in rebuilding their storefronts and workshops.
+
+- A quest which mimics the typical "minor bad guys being controlled by bigger bad guys" trope in DnD adventures.
+
+- Password to get in somewhere
+
