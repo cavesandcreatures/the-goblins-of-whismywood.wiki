@@ -1,0 +1,40 @@
+Basically a cheap knockoff of DnD. This game is played at the [LGS](Local-Gaming-Shop). Sometimes the kids at the LGS play this at the [Tavern](Tavern-(Cuckoo's-Perch)). Other NPCs at the Tavern may have seen them.
+
+The way this differs from actual DnD is the meta game: players can convince the kids that they're allowed to do anything they want using CHA rolls. So they're basically using the DnD game mechanics to play the sub-DnD game. Not entirely sure how funny this will be to the players.
+
+Whomever is running the game (presumably [Monty](monty)) can use voices for DM'ing and NPCs. It would be really funny to have their otherwise wimpy/nerdy voice replaced with something totally normal for these occasions.
+
+Description
+---
+Since DnD takes place in the distant past, CnC does too. Players will play cavemen/women and the monsters will mostly be dinosaurs.
+
+Differences from typical DnD sessions:
+
+* Players will roll D6 instead of D20 for ability checks. 
+* Monsters are super weak, and the game should move lighting-fast.
+* Puzzles should be nearly impossible for the players to pass since they have super low intelligence.
+
+The classes they can pick from are:
+
+- Warrior: Has high strength, and a stone axe with can do high amounts of damage
+- Hunter: Uses a spear and arrows with long-range, medium-damage attacks
+- Gatherer: Uses a walking stick with low-damage attacks, has low strength, but can carry a lot of stuff to support the team
+- Mammoth Whisperer: Can influence the will of one or more mammoths with the serene sound of their soothing words
+- Shaman: Can use random items to build ritualistic trinkets to transform into a half-human beast, and may be useful that way
+
+The attributes they all have are:
+
+* Players can work alongside herbivores, but must fight against the carnivores.
+* Players must speak in mono-syllabic words. They can form sentences.
+* Everyone has a bone through their hair and a leopard loin cloth of some sort.
+* They all have extremely low intelligence, and make d6 INT rolls with disadvantage, and with -3 modifiers.
+* Players have teeth instead of gold/GP.
+* If it comes up: you're all cannibals.
+
+Plot
+---
+A T-Rex has stolen the caveprincess, and they players need to get her back. They will have to travel through the local tar pit, ascend a volcano, and enter the T-Rex lair to find and free the princess.
+
+TODO
+---
+Maps, finish plot line
