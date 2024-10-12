@@ -41,6 +41,7 @@ A T-Rex has stolen the caveprincess, and they players need to get her back. They
 Area 1
 ---
 * Tar Pits
+* Players must cross the sticky, bubbling tar pits
 * 
 
 
