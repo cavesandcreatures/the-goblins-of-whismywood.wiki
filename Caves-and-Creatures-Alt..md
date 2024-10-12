@@ -44,6 +44,7 @@ Area 1
 * 
 
 
-TODO
+Maps
 ---
-Maps, finish plot line
+![Tar](https://github.com/user-attachments/assets/ade5bf85-bbad-4ad2-a650-4664e5f06857)
+![lava](https://github.com/user-attachments/assets/bb68ceeb-ea89-4cbe-b03a-b5d854f3e2d0)
