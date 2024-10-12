@@ -35,6 +35,15 @@ Plot
 ---
 A T-Rex has stolen the caveprincess, and they players need to get her back. They will have to travel through the local tar pit, ascend a volcano, and enter the T-Rex lair to find and free the princess.
 
+> [!IMPORTANT]
+> All maps should be gridless to speed up this mini quest
+
+Area 1
+---
+* Tar Pits
+* 
+
+
 TODO
 ---
 Maps, finish plot line
