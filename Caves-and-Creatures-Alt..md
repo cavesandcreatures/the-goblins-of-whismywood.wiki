@@ -24,12 +24,12 @@ The classes they can pick from are:
 
 The attributes they all have are:
 
-* Players can work alongside herbivores, but must fight against the carnivores.
-* Players must speak in mono-syllabic words. They can form sentences.
-* Everyone has a bone through their hair and a leopard loin cloth of some sort.
-* They all have extremely low intelligence, and make d6 INT rolls with disadvantage, and with -3 modifiers.
-* Players have teeth instead of gold/GP.
-* If it comes up: you're all cannibals.
+* Players can work alongside herbivores, but must fight against the carnivores
+* Players must speak in mono-syllabic words. They can form sentences
+* Everyone has a bone through their hair and a leopard loin cloth of some sort
+* They all have extremely low intelligence, and make d6 INT rolls with disadvantage, and with -3 modifiers
+* Players have teeth instead of gold/GP
+* If it comes up: you're all cannibals
 
 Plot
 ---
