@@ -10,9 +10,9 @@ Since DnD takes place in the distant past, CnC does too. Players will play cavem
 
 Differences from typical DnD sessions:
 
-* Players will roll D6 instead of D20 for ability checks. 
-* Monsters are super weak, and the game should move lighting-fast.
-* Puzzles should be nearly impossible for the players to pass since they have super low intelligence.
+* Players will roll D6 instead of D20 for all checks
+* Monsters are super weak, and the game should move lighting-fast
+* Puzzles should be nearly impossible for the players to pass since they have super low intelligence
 
 The classes they can pick from are:
 
