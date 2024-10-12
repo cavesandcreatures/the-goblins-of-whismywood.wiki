@@ -16,11 +16,11 @@ Differences from typical DnD sessions:
 
 The classes they can pick from are:
 
-- Warrior: Has high strength, and a stone axe with can do high amounts of damage
-- Hunter: Uses a spear and arrows with long-range, medium-damage attacks
-- Gatherer: Uses a walking stick with low-damage attacks, has low strength, but can carry a lot of stuff to support the team
-- Mammoth Whisperer: Can influence the will of one or more mammoths with the serene sound of their soothing words
-- Shaman: Can use random items to build ritualistic trinkets to transform into a half-human beast, and may be useful that way
+- **Warrior**: Has high strength, and a stone axe with can do high amounts of damage
+- **Hunter**: Uses a spear and arrows with long-range, medium-damage attacks
+- **Gatherer**: Uses a walking stick with low-damage attacks, has low strength, but can carry a lot of stuff to support the team
+- **Mammoth Whisperer**: Can influence the will of one or more mammoths with the serene sound of their soothing words
+- **Shaman**: Can use random items to build ritualistic trinkets to transform into a half-human beast, and may be useful that way
 
 The attributes they all have are:
 
