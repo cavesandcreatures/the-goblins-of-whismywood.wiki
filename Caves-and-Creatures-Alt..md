@@ -38,11 +38,22 @@ A T-Rex has stolen the caveprincess, and they players need to get her back. They
 > [!IMPORTANT]
 > All maps should be gridless to speed up this mini quest
 
-Area 1
+Area 1: Tar Pits
 ---
-* Tar Pits
 * Players must cross the sticky, bubbling tar pits
-* 
+* While passing by the pits, two [undead dinosaur](undead-dinosaur) skeleton monsters will pop up and attack
+* They only appear halfway out of the tar, and are otherwise immobile
+* They can throw tar onto players to slow them down, but try not to slow down the game too much
+* Players can escape the area and will not be pursued by the monsters here
+
+Area 2: Volcano
+---
+* Same map as tar pits, but with lava
+* While passing through this area, players will be swooped by fire-breathing [pterodactyls](pterodactyl)
+* Players can escape the area and will not be pursued by the monsters here
+
+Area 3: Top of the Volcano
+---
 
 
 Maps
