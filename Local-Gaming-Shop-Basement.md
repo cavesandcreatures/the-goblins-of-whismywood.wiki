@@ -35,7 +35,9 @@ Room 2
 
 ---
 
-* The Skeletons have constructed a contraption that rolls a giant, adamantine D20. The players, when presented with the die, can work together to hoist it up, and then let it fall. An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
+* The Skeletons have constructed a contraption that rolls a giant, adamantine D20
+* The players, when presented with the die, can work together to hoist it up, and then let it fall
+* An oversized D20 can be used on the table to show this. Once the die stops rolling, the number it lands on activates a door or a trap.
 
 Room 3
 ---
