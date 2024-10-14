@@ -34,8 +34,6 @@ NPCs
 
 [Taxman](Taxman)
 
-[Wilbur](Wilbur)
-
 Places
 ---
 [Goblin Jail](Goblin-Jail)
