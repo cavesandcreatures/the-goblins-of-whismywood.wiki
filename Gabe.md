@@ -7,5 +7,5 @@ STR 3, DEX 5, CON 5, INT 10, WIS 3, CHA 5
 
 Related Quests
 ---
-* [Caves and Creatures](Caves-and-Creatures)
+* [Caves and Creatures](Caves-and-Creatures-Alt)
 * [LGS Basement](LGS-Basement)
