@@ -63,7 +63,10 @@ Area 3: Top of the Volcano
 
 Reward
 ---
-[LGS Basement Key](LGS-Basement-Key): unlocks the basement door leading to the [LGS Basement](LGS-Basement) quest
+**[LGS Basement Key](LGS-Basement-Key)**
+
+* unlocks the basement door leading to the [LGS Basement](LGS-Basement) quest
+* Given to the players by the LGS kids
 
 
 Maps
