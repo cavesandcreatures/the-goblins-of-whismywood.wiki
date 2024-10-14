@@ -1,0 +1,1 @@
+Unlocks the [Local Gaming Shop](Local-Gaming-Shop) basement door, leading to the [basement](Local-Gaming-Shop-Basement) quest
