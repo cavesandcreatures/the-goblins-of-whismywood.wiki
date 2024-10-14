@@ -32,8 +32,6 @@ NPCs
 
 [Nerdsworth](Nerdsworth)
 
-[Phil](Phil)
-
 [Taxman](Taxman)
 
 [Wilbur](Wilbur)
