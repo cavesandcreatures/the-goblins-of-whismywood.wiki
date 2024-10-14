@@ -61,6 +61,10 @@ Area 3: Top of the Volcano
 * If the players manage to defeat the T-Rex, the rescue the Caveprincess and win the game!
 * The LGS kids can argue about who gets to marry her
 
+Reward
+---
+[LGS Basement Key](LGS-Basement-Key): unlocks the basement door leading to the [LGS Basement](LGS-Basement) quest
+
 
 Maps
 ---
