@@ -12,7 +12,7 @@ Differences from typical DnD sessions:
 
 * Players will roll D6 instead of D20 for all checks
 * Monsters are super weak, and the game should move lighting-fast
-* Puzzles should be hilariously impossible for the players to pass since they have super low intelligence
+* INT rolls should be hilariously low for the players since they all have low INT
 
 The classes they can pick from are:
 
@@ -28,12 +28,12 @@ The attributes they all have are:
 * Players must speak in mono-syllabic words. They can form sentences
 * Everyone has a bone through their hair and a leopard loin cloth of some sort
 * They all have extremely low intelligence, and make d6 INT rolls with disadvantage, and with -3 modifiers
-* Players have teeth instead of gold/GP
+* Players have teeth instead of gold/GP, and can remove their own teeth to increase their funds
 * If it comes up: you're all cannibals
 
 Plot
 ---
-A T-Rex has stolen the caveprincess, and they players need to get her back. They will have to travel through the local tar pit, ascend a volcano, and enter the T-Rex lair to find and free the princess.
+A T-Rex has stolen the [Caveprincess](Caveprincess), and they players need to get her back. They will have to travel through the local tar pit, ascend a volcano, and enter the T-Rex lair to find and free the princess.
 
 > [!IMPORTANT]
 > All maps should be gridless to speed up this mini quest
@@ -54,6 +54,12 @@ Area 2: Volcano
 
 Area 3: Top of the Volcano
 ---
+* Players will meet the [T-Rex](T-Rex) here
+* The Caveprincess is locked up behind the T-Rex
+* Players can focus on taking down the T-Rex, or saving the princess
+* Remember that INT rolls should be utterly low for the players since they're cave-people
+* If the players manage to defeat the T-Rex, the rescue the Caveprincess and win the game!
+* The LGS kids can argue about who gets to marry her
 
 
 Maps
