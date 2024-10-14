@@ -90,6 +90,8 @@ Monsters
 
 [Owlbear Rug](Owlbear-Rug)
 
+[Undead Dinosaur](Undead-Dinosaur)
+
 Items
 ---
 [Mellowberry](Mellowberry)
