@@ -96,6 +96,8 @@ Items
 ---
 [Mellowberry](Mellowberry)
 
+[LGS Basement Key](LGS-Basement-Key)
+
 [LGS Owner Timepiece](LGS-Owner-Timepiece)
 
 [Taxman's Timepiece](Taxman's-Timepiece)
