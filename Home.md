@@ -40,10 +40,6 @@ NPCs
 
 Places
 ---
-[Forest](Forest)
-
-[Forest Cave](Forest-Cave)
-
 [Goblin Jail](Goblin-Jail)
 
 [TODO Goblin Radio Station (KGBN)](Gobin-Radio-Station-(KGBN))
