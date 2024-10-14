@@ -92,6 +92,8 @@ Monsters
 
 [Pterodactyl](Pterodactyl)
 
+[T‐Rex](T‐Rex)
+
 [Undead Dinosaur](Undead-Dinosaur)
 
 Items
