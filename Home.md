@@ -108,10 +108,6 @@ Items
 
 [Timepiece Pieces](Timepiece-Pieces)
 
-Maps
----
-[Cryptid Forest](Cryptid-Forest)
-
 Resources
 ---
 [Dice Grimorium's free map library](https://dicegrimorium.com/free-rpg-map-library/)
