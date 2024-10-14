@@ -1,7 +1,5 @@
 https://5e.tools/bestiary.html#druid_mm
 
-Stats
----
 AC 11, HP 27, SPD 30
 
 STR 10, DEX 12, CON 13, INT 12, WIS 15, CHA 11
