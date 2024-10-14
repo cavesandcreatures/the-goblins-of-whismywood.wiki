@@ -80,6 +80,10 @@ Monsters
 
 [Goblins](Goblins)
 
+[LGS Owner](LGS-Owner)
+
+[LGS Skeletons](LGS-Skeletons)
+
 [Mimic](Mimic)
 
 [Owlbear](Owlbear)
