@@ -30,6 +30,8 @@ NPCs
 
 [McWiki](McWiki)
 
+[Monty](Monty)
+
 [Nerdsworth](Nerdsworth)
 
 [Taxman](Taxman)
