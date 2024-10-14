@@ -90,7 +90,7 @@ Monsters
 
 [Owlbear Rug](Owlbear-Rug)
 
-[Pterodactyls](Pterodactyls)
+[Pterodactyl](Pterodactyl)
 
 [Undead Dinosaur](Undead-Dinosaur)
 
