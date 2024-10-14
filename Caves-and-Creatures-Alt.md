@@ -60,3 +60,4 @@ Maps
 ---
 ![Tar](https://github.com/user-attachments/assets/ade5bf85-bbad-4ad2-a650-4664e5f06857)
 ![lava](https://github.com/user-attachments/assets/bb68ceeb-ea89-4cbe-b03a-b5d854f3e2d0)
+![Volcano-Top](https://github.com/user-attachments/assets/a35e0e3c-33a2-4998-9f52-ad54530067f0)
