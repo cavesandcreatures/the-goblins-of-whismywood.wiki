@@ -47,7 +47,7 @@ Room 3
 
 Monsters
 ---
-[Skeletons](https://5e.tools/bestiary.html#skeleton_mm)
+[LGS Skeletons](LGS-Skeletons)
 
 
 Maps
