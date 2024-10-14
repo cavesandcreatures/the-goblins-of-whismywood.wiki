@@ -26,6 +26,8 @@ NPCs
 
 [Local Gaming Shop Owner](LGS-Owner)
 
+[LGS Kids](LGS-Kids)
+
 [Marsh](Marsh)
 
 [McWiki](McWiki)
