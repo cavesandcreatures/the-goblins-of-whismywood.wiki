@@ -16,6 +16,8 @@ NPCs
 ---
 [Barkeep](Barkeep)
 
+[Caveprincess](Caveprincess)
+
 [Derek the Druid](Derek-the-Druid)
 
 [DJ Cowlick](DJ-Cowlick)
