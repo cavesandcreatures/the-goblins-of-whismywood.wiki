@@ -11,7 +11,7 @@ Personality
 * Sounds like Rex Harrison from Dr. Dolittle, or maybe Hugh Grant from Paddington 2
 * A little frantic and eccentric though, seems to be better with animals than with people
 * Takes on the form a Jackaloupe, which is most likely how the players will first encounter him.
-* Knows [McWiki](mcwiki) and the [Barkeep](barkeep) from the [Cuckoo's Perch](Tavern)
+* Knows [McWiki](mcwiki) and the [Barkeep](barkeep) from the [Cuckoo's Perch](Tavern-(Cuckoo's-Perch))
 
 Quotes
 ---
