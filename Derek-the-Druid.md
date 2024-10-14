@@ -13,10 +13,6 @@ Personality
 * Takes on the form a Jackaloupe, which is most likely how the players will first encounter him.
 * Knows [McWiki](mcwiki) and the [Barkeep](barkeep) from the [Cuckoo's Perch](Tavern-(Cuckoo's-Perch))
 
-Quotes
----
-???
-
 Actions
 ---
 Quarterstaff. 
@@ -25,8 +21,4 @@ Hit: 3 (1d6) bludgeoning damage, 4 (1d8) bludgeoning damage if wielded with two 
 
 Related Quests
 ---
-[Cryptid Hunt](cryptid-hunt)
-
-Rewards
----
-???
+* [Cryptid Hunt](cryptid-hunt)
