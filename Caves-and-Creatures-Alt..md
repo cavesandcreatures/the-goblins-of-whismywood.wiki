@@ -49,7 +49,7 @@ Area 1: Tar Pits
 Area 2: Volcano
 ---
 * Same map as tar pits, but with lava
-* While passing through this area, players will be swooped by fire-breathing [pterodactyls](pterodactyl)
+* While passing through this area, players will be swooped by fire-breathing [pterodactyls](pterodactyls)
 * Players can escape the area and will not be pursued by the monsters here
 
 Area 3: Top of the Volcano
