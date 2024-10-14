@@ -47,8 +47,8 @@ Room 3
 
 Monsters
 ---
-[LGS Skeletons](LGS-Skeletons)
-
+* [LGS Skeletons](LGS-Skeletons)
+* [LGS Owner](LGS-Owner)
 
 Maps
 ---
