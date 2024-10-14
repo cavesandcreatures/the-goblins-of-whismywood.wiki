@@ -14,3 +14,6 @@
 
 - Password to get in somewhere
 
+- Prisoner's Dilemma? Have party members get into a situation where they have to agree not to take action to succeed?
+
+
