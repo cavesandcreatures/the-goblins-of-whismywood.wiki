@@ -24,4 +24,4 @@ Outcomes
 
 Related Items
 ---
-[Mellowberry](Mellowberry)
+* [Mellowberry](Mellowberry)
