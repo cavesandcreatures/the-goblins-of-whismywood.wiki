@@ -3,7 +3,7 @@ AC 13, HP 60, SPD 40
 STR 20, DEX 12, CON 17, INT 3, WIS 12, CHA 7
 
 * The owlbear hates the goblins, therefore could be tempted to fight with the party against the goblins at some point.
-* If still affected by the [mellowberries](mellowberry), the owlbear will be weaker
+* If still affected by the [mellowberries](Mellowberry), the owlbear will be weaker
 
 * IDEA: the owlbear has encountered the timepiece, but is somehow immune to the nightly memory-wipe. It can remember when it had the timepiece in its possession (or it currently still has it, if we want to make this into a quest), and longs to keep it because life is so much easier when everything resets everyday; food is always in the same place, avoiding goblins is easy.
 
