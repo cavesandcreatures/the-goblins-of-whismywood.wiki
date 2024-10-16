@@ -21,8 +21,7 @@ NPCs
 
 Related Items
 ---
-[LGS Basement Key](LGS-Basement-Key)
-
+* [LGS Basement Key](LGS-Basement-Key)
 
 Quests
 ------
