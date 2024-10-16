@@ -10,7 +10,7 @@ The boys help out around the shop, but the owner hasn't been around at all today
 
 Motivation
 ---
-The boys don't really know how to run the shop, or even have anything to sell since all the stock is gone. They just play [CnC](Caves-and-Creatures) all day. They would like to have their boss come back so that they can work again, plus he's the best CM (cave master) in Whismywood. They have a key to the basement, which they'll be willing to give up if the players play a round of CnC with them.
+The boys don't really know how to run the shop, or even have anything to sell since all the stock is gone. They just play [CnC](Caves-and-Creatures-Alt) all day. They would like to have their boss come back so that they can work again, plus he's the best CM (cave master) in Whismywood. They have a key to the basement, which they'll be willing to give up if the players play a round of CnC with them.
 
 NPCs
 ----
