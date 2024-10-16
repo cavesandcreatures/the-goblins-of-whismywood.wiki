@@ -14,9 +14,8 @@ The boys don't really know how to run the shop, or even have anything to sell si
 
 NPCs
 ----
-* [Monty](Monty): playing the Magician
-* [Gabe](Gabe): playing the Gladiator
-* [Preston](Preston): playing the Physician
+* [Monty](Monty)
+* [Gabe](Gabe)
 
 Quests
 ------
