@@ -1,13 +1,11 @@
 * Basically a cheap knockoff of DnD.
 * This game is played at the [LGS](Local-Gaming-Shop).
 * Sometimes the kids at the LGS play this at the [Cuckoo's-Perch](Tavern-(Cuckoo's-Perch)). [McWiki](McWiki) and other NPCs at the Tavern may have seen them.
-
----
-
 * The way this differs from actual DnD is that the players can convince the kids that they're allowed to do anything they want using CHA rolls.
   * This bit of meta-gaming should be basically like bullying the DM.
+  * This might get confusing for new players since they are now playing players playing DnD, and the DM is playing the DM.
 
-Description
+Playing the Game
 ---
 The CM (Cave Master) will prompt the players to pick characters to play, most likely simpler versions of the character sheets they already have. [Preston](Preston) and [Gabe](Gabe) can jump in too, and make ridiculous suggestions.
 
