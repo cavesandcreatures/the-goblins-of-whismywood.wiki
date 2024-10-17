@@ -1,14 +1,13 @@
 AC 13, HP 30, SPD 15
 
 STR 18, DEX 20, CON 13, INT 10, WIS 10, CHA 7
-___
 
-* Rough, woodsman-like vibe, kind of like Nick Offerman 
-* Hates the goblins and has one taxidermied in his secret room
+* Rough, woodsman-like vibe, kind of like Nick Offerman, but not particuarly approachable
 * Has a secret room under the rug filled with cryptids he has taxidermied
-* Doesn't talk much, and doesn't like to be bothered, difficult to communicate
+* Hates the goblins and has one taxidermied in his secret room
 * He takes pride in his work, believing that what he does provides animals with eternal life [foreshadowing!] and honors them. That is why he seeks out cryptids: to show the world they existed, and also show that he captured them himself
 * Has newfound necromancer powers thanks to finding a piece of the timepiece, and uses it to command taxidermied monsters on-command, effectively rewinding time for them but without the precision that the reunified timepiece can bring
+* Did _NOT_ kill all of the beasts in his house: some he found, some were an accident (hit a deer with his cart), but the big ones are from local adventurers
 
 Related Quests
 ---
