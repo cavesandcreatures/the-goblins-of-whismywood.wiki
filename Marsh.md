@@ -6,7 +6,8 @@ AC 10, HP 20, SPD 20
 * Goblin judge of [Goblin Court](Goblin-Court)
   * Is not very familiar with formal court procedings, but went to a human courtroom once and pieced together some context and buzz words from what he saw there
   * Runs his court room in a corrupt fashion, favoring the goblin prosecutors in every case
-  * Can be outsmarted in court, especially with help from [Harvard Law](Harvard-Law).
+  * Can be outsmarted in court, especially with help from [Harvard Law](Harvard-Law)
+* Marsh wants to take-over the town, but doesn't appear to be doing much to help it maintain a functioning society there
 
 ---
 
@@ -19,10 +20,11 @@ AC 10, HP 20, SPD 20
 ---
 
 * During the day, Marsh is typically asleep
+  * He parties with the goblins late into the night
 * His use of the timepiece let's him skip the hangover from previous night's partying, and the players might observe this if they encounter him after he has woken up, or if they encouter the goblins waking him up
 * Marsh can be bargained with, and the players could come up with some sort of trade for Marsh's timepiece
   * He's into power, wealth, and other stuff like that
-* Some goblins could be convinced to try and usurp Marsh, or steal his timepiece and trade it to the players.
+* Some goblins could be convinced to try and usurp Marsh, or steal his timepiece and trade it to the players
 
 
 Skills and Senses
@@ -41,3 +43,4 @@ Actions
 Related Quests
 ---
 * [Robbing Marsh](Robbing-Marsh)
+* [Relocating the Goblins](Relocating-the-Goblins)
