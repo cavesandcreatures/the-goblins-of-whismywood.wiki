@@ -60,13 +60,15 @@ Quests
 
 [Goblin Court](Goblin-Court)
 
-[Robbing Marsh](Robbing-Marsh)
-
 [Local-Gaming-Shop-Basement](Local-Gaming-Shop-Basement)
 
 [Owlbear Tipping](Owlbear-Tipping)
 
 [Owlbear Quest](Owlbear-Quest)
+
+[Relocating the Goblins](Relocating-the-Goblins)
+
+[Robbing Marsh](Robbing-Marsh)
 
 Puzzles
 ---
