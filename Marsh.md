@@ -6,11 +6,15 @@ AC 10, HP 20, SPD 20
 * Goblin judge of [Goblin Court](Goblin-Court)
   * Is not very familiar with formal court procedings, but went to a human courtroom once and pieced together some context and buzz words from what he saw there
   * Runs his court room in a corrupt fashion, favoring the goblin prosecutors in every case
-* Can be outsmarted, especially with help from [Harvard Law](Harvard-Law).
+  * Can be outsmarted in court, especially with help from [Harvard Law](Harvard-Law).
+
+---
+
 * Marsh has one of the [timepiece pieces](Marsh's-Timepiece) ornamentally slung around his neck
+  * Has to power to remove status effects
   * He can use it to sober up any of the goblins in town, allowing them to fight with normal stats instead of with disadvantage
 * Players will most likely not want to start a fight with the goblins, seeing as there are so many, and one of the tenants of this campaign is that there are always an overwhelming amount of goblins in town at any given time
-  * They'll have to find some other way of getting the necklace from Marsh.
+  * They'll have to find some other way of getting the necklace from Marsh, possibly from the [Robbing Marsh](Robbing-Marsh) quest
 
 ---
 
