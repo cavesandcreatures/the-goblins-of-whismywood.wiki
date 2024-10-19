@@ -31,3 +31,4 @@ Session 3
 * The players got leveled up to lvl 3 after defeating Norman in the LGS Basement
 * Players now have Norman's timepiece
 * They now know that there are 2 pieces left
+* Polly got inspiration for crafting a limerick about McWiki
