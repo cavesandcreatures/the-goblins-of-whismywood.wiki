@@ -14,7 +14,8 @@ Shelby: Gil
 
 Session 1
 ---
-* Visited the Taxman, got a mission to get the Jackaloupe. Found it, met Derek, got to the Goblin Jail. Derek wants to be an eagle someday.
+* Visited the Taxman, got a mission to get the Jackaloupe. Found it, met Derek, got to the Goblin Jail
+* Derek wants to be an eagle someday
 
 Session 2
 ---
