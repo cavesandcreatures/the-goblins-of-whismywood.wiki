@@ -9,6 +9,9 @@ Overview
 
 [Ideas](Ideas)
 
+Group Logs
+---
+[Group 1](Group-1)
 
 NPCs
 ---
