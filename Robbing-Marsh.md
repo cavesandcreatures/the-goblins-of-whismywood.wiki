@@ -39,3 +39,4 @@ Basement
   * Players can duke it out with the goblins, should be a rather large battle
   * The goblins are hungover, low on sleep, and/or still drunk, so they all fight with severe disadvantage
   * Remember that they will all reset at midnight later that day
+* If captured, the players could be sent to [Golbin Jail](Goblin-Jail) or sent immediately on the [Owlbear Tipping](Owlbear-Tipping) quest
