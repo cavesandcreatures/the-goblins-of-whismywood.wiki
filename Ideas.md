@@ -16,4 +16,7 @@
 
 - Prisoner's Dilemma? Have party members get into a situation where they have to agree not to take action to succeed?
 
+- THE CURSE OF OPPOSITES: The character(s) have to talk like Bizzaro to get what they want. Could be something that happens in a place, or a spell which affects one or more characters.
+
+- Have one quest giver ask for "the lute" but don't point out the spelling
 
