@@ -13,7 +13,7 @@ Human Rogue - level 3
 
 STR 9, DEX 10, CON 13, INT 12, WIS 5, CHA 5
 
-AC 10, HP 30, SPD 20
+AC 10, HP 30, SPD 20, DC 10
 
 **Cantrips**
 
