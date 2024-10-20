@@ -20,3 +20,4 @@
 
 - Have one quest giver ask for "the lute" but don't point out the spelling
 
+- Create an afterlife for when player's die
