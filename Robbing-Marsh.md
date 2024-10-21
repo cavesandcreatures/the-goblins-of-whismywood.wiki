@@ -14,6 +14,7 @@ Basement
 
 1st Floor
 ---
+* [Nerdworth](Nerdsworth) can utilize the parts in any of the rooms to build an [Eldritch Cannon](https://5e.tools/classes.html#artificer_tce,state:feature=s2-0~sub-artillerist-tce=b1) in about an hour
 * Forge (southeast) has some basic tools and weapons, nothing special
   * Goblins have apparently been cooking in the chimney, where a blacksmith would normally heat up weaponry
     * Unfishined game of CnC on the anvil
