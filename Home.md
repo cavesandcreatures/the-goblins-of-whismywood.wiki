@@ -13,6 +13,8 @@ Group Logs
 ---
 [Group 1](Group-1)
 
+[Group 2](Group-2)
+
 NPCs
 ---
 [Barkeep](Barkeep)
