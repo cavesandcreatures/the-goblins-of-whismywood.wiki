@@ -20,3 +20,9 @@ Session 1
 * Lauren drops Marsh's wig into the well, attempting to frame a goblin for stealing Marsh's wig and timepiece
 * They head to the LGS and persuade the kids to let them in the basement
 * They fight the skeletons and get the LGS Owner's door open
+* Laura used mending to confirm that the 2 timepieces 
+* Players are thinking about
+  * Playing CnC
+  * Talking to the Displacer Beast
+  * Talking to McWiki
+  * They don't know how to use the timepieces yet, or know that they can use their powers
