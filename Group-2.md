@@ -33,8 +33,13 @@ Session 2
 * Player Egyptian-walk into the LGS Owner's room
   * They defeat him with THL and tie him up, taking the timepiece
   * They flip through a magazine with prices of LGS-type collectibles, published by Wizards of the Sword Coast
-* Cuckoo clock is fixed
-* They head to Goblin Jail without getting caught by the goblins
+* They head back to the tavern to try and learn more from McWiki
+  * Cuckoo clock is fixed
+  * He doesn't know anything about the timepiece (despite knowing how to fix the cuckoo clock) 
+  * McWiki tells them about a young man who passed through the town but is probably in goblin jail
+  * They decide head to Goblin Jail 
+  * They make it through town without getting caught by the goblins, who are all wasted
+  * Edward Fortyhands stops them momentarily to ask if they know where Marsh's timepiece is; they play stupid and convince him they don't know
 * They approach the forest where they meet the Taxman
   * He tells them he knows they stole his timepiece, and he wants it back, and they offer to catch a Jackalope as payment for the timepiece
   * He agrees, gives them a ton of knowledge on how to catch one, and then they decide not to do that after all
