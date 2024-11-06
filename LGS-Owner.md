@@ -23,7 +23,7 @@ AC 10, HP 30, SPD 20, DC 10
 
 **1st Level Spells**
 
-* [Tasha's Hideous Laughter](https://5e.tools/spells.html#tasha's%20hideous%20laughter_phb)
+* [Tasha's Hideous Laughter](https://5e.tools/spells.html#tasha's%20hideous%20laughter_phb) (as "Norman's Hideous Nerd Banter" which makes characters nerd out on something)
 * [Magic Missle](https://5e.tools/spells.html#magic%20missile_phb)
 
 Battle
