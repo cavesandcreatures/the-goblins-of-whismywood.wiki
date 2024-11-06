@@ -26,3 +26,26 @@ Session 1
   * Talking to the Displacer Beast
   * Talking to McWiki
   * They don't know how to use the timepieces yet, or know that they can use their powers
+
+
+Session 2
+---
+* Player Egyptian-walk into the LGS Owner's room
+  * They defeat him with THL and tie him up, taking the timepiece
+  * They flip through a magazine with prices of LGS-type collectibles, published by Wizards of the Sword Coast
+* Cuckoo clock is fixed
+* They head to Goblin Jail without getting caught by the goblins
+* They approach the forest where they meet the Taxman
+  * He tells them he knows they stole his timepiece, and he wants it back, and they offer to catch a Jackalope as payment for the timepiece
+  * He agrees, gives them a ton of knowledge on how to catch one, and then they decide not to do that after all
+* They move through the forest and find the goblin jail cave
+  * Timtam puts the two guards to sleep
+  * The party walks in
+* They find Nerdsworth who explains everything, and they test out the time loop by having a countdown to midnight
+  * They do NOT get reset, and they give Nerdsworth the time pieces to try and stick them back together
+  * Kael attempts to use the Taxman's timepiece after Nerdsworth demonstrates it on a rat skeleton, but finds he is not attuned to it
+  * The party takes Nerdsworth with them to find a tool which he can use to fix the timepiece
+* They head back to the town square where they find everyone is asleep: I guess the time loop just knocks everyone out at midnight
+  * They enter the Taxman's shop and Nerdsworth finds an All-Purpose Tool he can use to fix the timepiece
+  * After a little tinkering he almost finishes putting it back together, when suddenly it starts to glow and lightning shoots out of it, four different colors to represent the four powers it contains
+  * The taxidermied animals start to stir, and the session ends
