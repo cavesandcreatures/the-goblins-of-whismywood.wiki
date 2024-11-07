@@ -32,3 +32,16 @@ Session 3
 * Players now have Norman's timepiece
 * They now know that there are 2 pieces left
 * Polly got inspiration for crafting a limerick about McWiki
+
+Session 4
+---
+* Plan: Have Alva's Patron show up at his house
+  * He's the landlord, wants to expand his real estate empire across the Sword Coast
+  * Will discuss plans with Alva and order him to secure new real estate prospects in any villages he visits
+  * He will be very busy, and will check back in with Alva in a month
+* The Group needs to get the last timepiece from Marsh, then get Nerdsworth to fix it
+  * Can find an all-purpose tool somewhere and begin to fix the timepiece, accidentally setting it off and triggering the following
+    * Restores broken parts of buildings which the goblins have trashed
+    * Ends the time loop
+    * Brings all taxidermied animals back to life and has the option to control them how he pleases
+    * Sobers up all the goblins and removes all status effects from anyone in town
