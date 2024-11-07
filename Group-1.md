@@ -35,7 +35,8 @@ Session 3
 
 Session 4
 ---
-* Plan: Have Alva's Patron show up at his house
+Outline:
+* Have Alva's Patron show up at his house
   * He's the landlord, wants to expand his real estate empire across the Sword Coast
   * Will discuss plans with Alva and order him to secure new real estate prospects in any villages he visits
   * He will be very busy, and will check back in with Alva in a month
