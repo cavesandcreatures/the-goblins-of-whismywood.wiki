@@ -54,6 +54,7 @@ Session 4
   * Time Lord Nerdsworth opens a portal peeps out to say thanks again, Maddie asks his name and he says, "NERDSWORTH" and then leaves, closing the portal
 * They go outside and the goblins thank them for avenging their buddy and agree to leave the town
 * They will level up next session
+* We did all this in 2 hours wtf
 
 TODO
 ---
