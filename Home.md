@@ -9,6 +9,8 @@ Overview
 
 [Ideas](Ideas)
 
+[Improvements](Improvements)
+
 Group Logs
 ---
 [Group 1](Group-1)
