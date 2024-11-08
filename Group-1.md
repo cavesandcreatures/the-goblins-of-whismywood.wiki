@@ -35,22 +35,29 @@ Session 3
 
 Session 4
 ---
-Outline:
-* Have Alva's Patron show up at his house
-  * He's the landlord, wants to expand his real estate empire across the Sword Coast
-  * Will discuss plans with Alva and order him to secure new real estate prospects in any villages he visits
-  * He will be very busy, and will check back in with Alva in a month
-* The Group needs to get the last timepiece from Marsh, then get Nerdsworth to fix it
-  * Can find an all-purpose tool somewhere and begin to fix the timepiece, accidentally setting it off and triggering the following
-    * Restores broken parts of buildings which the goblins have trashed
-    * Ends the time loop
-    * Brings all taxidermied animals back to life and has the option to control them how he pleases
-    * Sobers up all the goblins and removes all status effects from anyone in town
-
 * Nerdsworth grabs a golden Trex mini to maybe give to the goblins as a gift
 * Polly dresses up like a goblin and deceives Edward Goblethands to trade the Golden Trex for Marsh's timepiece
   * He agrees, and she does an exotic dance to distract him while Nyx throws a rope through the window, Zil casts a darkness spell, and they climb down and escape
 * They meet up at the tavern and learn how each of the timepieces work from Nerdsworth
 * They take a long rest at the inn
 * They make "missing goblin" posters and post them up around town
-* ...
+* While outside they find two goblins playing a three-player board game, with a missing player
+  * They (Timmy and Zimmy) tell them party about Jimmy who peeked inside the Taxman's house and got pulled inside, and they haven't seen him since
+  * The players tell them that Taxman taxidermied Jimmy, which makes all the goblins mad, and they go to confront the Taxman
+* Taxman kills Edward by stabbing him through the hole in the door
+  * Ballroom Blitz starts playing
+  * Taxman opens the door and all the taxidermed animals slither, roll, and claw their way out for a showdown between them and the goblins
+* The players defeat the Taxman, "killing" the taxidermied animals
+  * Nerdsworth roasted some goblins, but the players were sad, so the goblins were ok afterall
+  * Nerdsworth attempted to bring back Edward Goblethands but failed, but then Zil used a wizard spell to replace his roll with a 16, and it worked!
+* Nerdsworth fixes the timepiece with an all purpose tool, then gives his goodbye speech
+  * Time Lord Nerdsworth opens a portal peeps out to say thanks again, Maddie asks his name and he says, "NERDSWORTH" and then leaves, closing the portal
+* They go outside and the goblins thank them for avenging their buddy and agree to leave the town
+* They will level up next session
+
+TODO
+---
+* Have Alva's Patron show up at his house
+  * He's the landlord, wants to expand his real estate empire across the Sword Coast
+  * Will discuss plans with Alva and order him to secure new real estate prospects in any villages he visits
+  * He will be very busy, and will check back in with Alva in a month
