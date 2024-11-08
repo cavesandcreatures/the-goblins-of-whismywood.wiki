@@ -46,3 +46,11 @@ Outline:
     * Ends the time loop
     * Brings all taxidermied animals back to life and has the option to control them how he pleases
     * Sobers up all the goblins and removes all status effects from anyone in town
+
+* Nerdsworth grabs a golden Trex mini to maybe give to the goblins as a gift
+* Polly dresses up like a goblin and deceives Edward Goblethands to trade the Golden Trex for Marsh's timepiece
+  * He agrees, and she does an exotic dance to distract him while Nyx throws a rope through the window, Zil casts a darkness spell, and they climb down and escape
+* They meet up at the tavern and learn how each of the timepieces work from Nerdsworth
+* They take a long rest at the inn
+* They make "missing goblin" posters and post them up around town
+* ...
