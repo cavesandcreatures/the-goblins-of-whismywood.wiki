@@ -64,3 +64,8 @@ Session 3 Prep
 * Nerdsworth finds that he can TEMPORARILY stop the timepiece from going haywire by "un-fixing" his changes to it, but it is only a matter of a short-amount-of-time until it will become out of control again
   * The only way around it is through it: Nerdsworth will have to attempt to fix the timepiece, thus releasing all the power from within at once, and until then it cannot be truly fixed
 
+* With the timepiece going bonkers, could the time loop be shortened? Not sure what that would look like
+* Might make more sense for the time loop to be "dialated", allowing memories to be restored beyond the previous 24-hour limit
+  * This would enable the three timepiece holders to recognize that the group has their timepieces, and engage in battle
+
+
