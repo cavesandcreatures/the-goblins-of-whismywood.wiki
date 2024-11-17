@@ -54,3 +54,12 @@ Session 2
   * They enter the Taxman's shop and Nerdsworth finds an All-Purpose Tool he can use to fix the timepiece
   * After a little tinkering he almost finishes putting it back together, when suddenly it starts to glow and lightning shoots out of it, four different colors to represent the four powers it contains
   * The taxidermied animals start to stir, and the session ends
+
+Session 3 Prep
+---
+* The timepiece is out of control!
+  * All of it's powers are coalescing and being released at once, and Nerdsworth will have to try and stop it
+  * Destroying the timepiece should not be an option since that's what got the group into this mess in the first place
+* Nerdsworth finds that he can TEMPORARILY stop the timepiece from going haywire by "un-fixing" his changes to it, but it is only a matter of a short-amount-of-time until it will become out of control again
+  * The only way around it is through it: Nerdsworth will have to attempt to fix the timepiece, thus releasing all the power from within at once, and until then it cannot be truly fixed
+
