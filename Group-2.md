@@ -57,6 +57,7 @@ Session 2
 
 Session 3 Prep
 ---
+* Murmmerings of wanting to meet the Mine Phlayers...
 * The timepiece is out of control!
   * All of it's powers are coalescing and being released at once, and Nerdsworth will have to try and stop it
   * Destroying the timepiece should not be an option since that's what got the group into this mess in the first place
