@@ -31,5 +31,4 @@ All the players are huddled around a table, and [a man](McWiki) is speaking to t
 
 What the players might not realize is that they're in a time loop! At the end of every evening, the time loop "resets" them back to the tavern, in the middle of this initial conversation. This also resets everything they've done in the world, mostly. Think of the state of the game at the beginning of a session as a "save point", giving the players a chance to experience the same scenarios in different ways, or even "speed run" through them once they've learned the right tricks. Ultimately, the time loop can be stopped, but how?
 
-The DM can decide whether or not to tell the players about the time loop before the first session start. However the NPCs are aware of the time loop regardless of their feelings about it.
 
