@@ -11,7 +11,7 @@ If you want to treat this as a one-shot and increase engagement, players could b
 
 DM Plot Knowledge
 ---
-Goblins have moved into the hamlet of Whismywood, and they're outta control! Maybe a month ago the first ones showed up, beligerant and threatening, they moved into a few old houses at the edge of town. Shortly thereafter more showed up, and more, until they developed their own little town, a clunky system of government, and some makeshift shops for their friends. They spend all day outside getting drunk, climbing up on the buildings, and just generally causing a rowdy scene.
+Goblins have moved into the hamlet of Whismywood, and they're outta control! Maybe a month ago the first ones showed up, beligerant and threatening, and they moved into a few old houses at the edge of town. Shortly thereafter more showed up, and more, until they developed their own little town, a clunky system of government, and some makeshift shops for their friends. They spend all day outside getting drunk, climbing up on the buildings, and just generally causing a rowdy scene.
 
 Goblins have ears everywhere, and as their numbers grow, so does their boldness-- and bizarreness. Any talk about removing the goblins is met with goblin-officiated court precedings, harassment, or worse.
 
@@ -29,7 +29,7 @@ I like to present this adventure as a free one that I found online, and the guy 
 
 All the players are huddled around a table, and [a man](McWiki) is speaking to them about the latest news in town.
 
-What the players might not realize is that they're in a time loop! At the end of every session, the time loop "resets" them back to the tavern, in the middle of this initial conversation. This also resets everything they've done in the world, mostly. Think of the state of the game at the beginning of a session as a "save point", giving the players a chance to experience the same scenarios in different ways, or even "speed run" through them once they've learned the right tricks. Ultimately, the time loop can be stopped, but how?
+What the players might not realize is that they're in a time loop! At the end of every evening, the time loop "resets" them back to the tavern, in the middle of this initial conversation. This also resets everything they've done in the world, mostly. Think of the state of the game at the beginning of a session as a "save point", giving the players a chance to experience the same scenarios in different ways, or even "speed run" through them once they've learned the right tricks. Ultimately, the time loop can be stopped, but how?
 
 The DM can decide whether or not to tell the players about the time loop before the first session start. However the NPCs are aware of the time loop regardless of their feelings about it.
 
